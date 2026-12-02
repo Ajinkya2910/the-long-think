@@ -1,45 +1,45 @@
 {
  "story": {
-  "headline": "Three draws, zero errors: Gukesh and Sindarov locked at 1.5-1.5",
-  "summary": "After three of 14 scheduled games, Gukesh and Sindarov are level at 1.5-1.5, with every game drawn. The engine logged no inaccuracies, mistakes or blunders for either player in any game, but the games were not always calm: the clock got tight more than once, and Game 3 went 60 moves before the draw.",
+  "headline": "Sindarov wins twice after four draws, leads 4-2",
+  "summary": "After six of 14 scheduled games, Sindarov leads Gukesh 4-2. The first four games were tightly contested draws in which both players stayed highly accurate, before Sindarov won Game 5 with White and Game 6 with Black. Game 7 is on 2026-12-02.",
   "sections": [
    {
-    "title": "Berlin walls and a quiet London",
-    "text": "With the white pieces, Sindarov twice met the Berlin Defense of the Ruy Lopez. In Game 1 Gukesh left theory with the novelty 13...Bd7, and Game 3 stayed in the book longest so far, until Sindarov's 14.a3. In between, Gukesh opened Game 2 with the London System, and Sindarov left theory with the quiet 11...Qd8 before a 20-move draw. One trend stands out: Gukesh's time used before leaving theory fell from 25m 15s to 16m 45s to just 1m 57s, while Sindarov's rose from 5m 17s to 7m 50s to 34m 45s."
+    "title": "Openings: varied, with Sindarov quicker out of the book",
+    "text": "Sindarov has steered the White games into a Berlin Defense twice and then a King's Indian Attack, while Gukesh's White games brought a London System, a Petrov's Defense and a Hyperaccelerated Dragon. Sindarov is credited with four novelties to Gukesh's two, including 5...Nc6 in Game 4, which left theory earlier than any other game so far. Preparation time has swung for Gukesh: just 1m 57s before leaving theory in Game 3, but 38m 30s in Game 5 before 11...b5. In Game 6, Sindarov needed only 1m 15s before leaving theory with 8...Nb6, the quickest of the match."
    },
    {
-    "title": "Clock pressure in Games 1 and 3",
-    "text": "Gukesh got into time trouble for the first time in Game 1, dropping to 4m 40s after 36...Kg8, partly after a 36m 14s think on 17...Bb4. Game 3 was the tightest so far: Sindarov fell to just 8 seconds after 39.Bb4, the first time trouble for Sindarov in this match, while Gukesh had 4m 48s after 39...Bxb5. Both players set match highs for total thinking time in that game, 2h 26m for Sindarov and 2h 23m for Gukesh. Gukesh's longest think has shrunk each game, from 36m 14s to 29m 29s to 15m 51s."
+    "title": "Clock pressure has hit Gukesh harder",
+    "text": "Gukesh first dropped under five minutes before move 40 in Game 1, at 4m 40s after 36...Kg8. Sindarov's tightest moment came in Game 3, with just 8s left after 39.Bb4, yet the game was still held to a draw. In Game 5, Gukesh spent 32m 45s on 13...Nd5 and was down to 31s after 39...gxf5. Both players have used most of their time in the middlegame: 67.6% for Gukesh and 70.6% for Sindarov."
    },
    {
-    "title": "Near-flawless on both sides",
-    "text": "Overall accuracy is almost identical, 98.9% for Gukesh and 98.8% for Sindarov, and both reached a match-high 99.2% in Game 3. In hard positions, both players have so far scored 100%: Gukesh over 6 moves and Sindarov over 10. Several key moments came quickly. Gukesh found the only safe king move 32...Kg8 in 12 seconds, and Sindarov found the only moves 38.Rh5 and 58.Bd2 in seconds. Game 3 ended with Sindarov holding a bishop and two pawns against Gukesh's bishop and three pawns."
+    "title": "Near-perfect draws, then the errors arrived",
+    "text": "In the first four games neither player made a single inaccuracy, mistake or blunder, and accuracy peaked at 99.3% for Sindarov in Game 4. The balance broke in Game 5, when the engine flagged 31...Qd2 by Gukesh as turning a level endgame sour. In Game 6, Gukesh's accuracy fell to 88.9% with two blunders, the quick 21.Qe2 and then 23.Qg4 after a 10-minute think. In positions the engine rates as hard, Sindarov is at 98.4% over 26 moves, compared with 89.1% over 12 moves for Gukesh."
    },
    {
-    "title": "What the ratings model says, and Game 4",
-    "text": "A rating model based on FIDE ratings, not on how the games were played, made Sindarov a heavy favourite before the match, at 92.1% to 7.9% for Gukesh. After three draws, that has eased to 88.4% for Sindarov and 11.6% for Gukesh. Game 4 is on 2026-11-28, with Gukesh playing White. For that game, the model gives 65.0% for a draw, 22.8% for a Sindarov win with Black and 12.2% for a Gukesh win."
+    "title": "What the rating model says next",
+    "text": "The rating model is based on FIDE ratings, a White bonus and a fixed draw rate, so it says nothing about how well anyone played. It already made Sindarov a 92.1% favourite before Game 1, and after Game 6 it gives Sindarov 99.1% to win the match. For Game 7, with Sindarov playing White, the model puts a draw at 65.0%, a Sindarov win at 32.4% and a Gukesh win at 2.6%. Eight games remain in the scheduled 14."
    }
   ],
   "takeaways": [
    {
-    "point": "All three games were drawn with zero inaccuracies, mistakes or blunders recorded for either player.",
+    "point": "Four flawless draws gave way to two straight wins for Sindarov, both coming after errors by Gukesh.",
     "based_on": [
      "games",
-     "score",
+     "records_and_firsts",
+     "score"
+    ]
+   },
+   {
+    "point": "Sindarov has been the more accurate player in hard positions, at 98.4% compared with 89.1% for Gukesh.",
+    "based_on": [
      "totals"
     ]
    },
    {
-    "point": "Gukesh is reaching the end of opening preparation ever faster, while Sindarov is spending ever more time there, peaking at 34m 45s in Game 3.",
+    "point": "Based on ratings alone, the model now gives Sindarov a 99.1% chance to win the match, and a draw is its most likely result for Game 7.",
     "based_on": [
-     "records_and_firsts",
-     "games"
-    ]
-   },
-   {
-    "point": "The rating model, built from ratings rather than the play, still has Sindarov as a strong favourite, though Gukesh's chances have edged up to 11.6%.",
-    "based_on": [
-     "rating_model"
+     "rating_model",
+     "next_game"
     ]
    }
   ],
@@ -50,15 +50,15 @@
     "Gukesh",
     "Sindarov"
    ],
-   "games_played": 3,
+   "games_played": 6,
    "games_scheduled": 14,
    "score": {
-    "Gukesh": 1.5,
-    "Sindarov": 1.5
+    "Gukesh": 2.0,
+    "Sindarov": 4.0
    },
    "next_game": {
-    "name": "Game 4",
-    "date": "2026-11-28"
+    "name": "Game 7",
+    "date": "2026-12-02"
    },
    "games": [
     {
@@ -218,44 +218,209 @@
       "Gukesh": "1B 3P"
      },
      "crowd_opinion": null
+    },
+    {
+     "game": 4,
+     "date": "2026-11-28",
+     "white": "Gukesh",
+     "black": "Sindarov",
+     "result": "draw",
+     "moves": 34,
+     "opening": "Petrov's Defense: Modern Attack (C43)",
+     "left_theory": "5...Nc6 by Sindarov",
+     "time_used_before_leaving_theory": {
+      "Sindarov": "1m 56s",
+      "Gukesh": "2m 30s"
+     },
+     "players": {
+      "Gukesh": {
+       "accuracy_pct": 99.2,
+       "inaccuracies": 0,
+       "mistakes": 0,
+       "blunders": 0,
+       "time_used": "1h 53m",
+       "longest_think": "25m 19s on 11.a4",
+       "lowest_clock_before_move_40_bonus": "6m 31s after 34.Qc8+"
+      },
+      "Sindarov": {
+       "accuracy_pct": 99.3,
+       "inaccuracies": 0,
+       "mistakes": 0,
+       "blunders": 0,
+       "time_used": "1h 41m",
+       "longest_think": "17m 58s on 5...Nc6",
+       "lowest_clock_before_move_40_bonus": "18m 17s after 33...Kf8"
+      }
+     },
+     "turning_points": [
+      "5...Nc6 (Sindarov, 17m 58s): Sindarov's long think produces a novelty: 5...Nc6",
+      "7...Be6 (Sindarov, 11m 07s): Sindarov spends eleven minutes choosing calm Be6",
+      "11.a4 (Gukesh, 25m 19s): Gukesh spends 25 minutes on a4",
+      "21.Rxe8 (Gukesh, 14m 38s): Gukesh spends fourteen minutes on a simple trade",
+      "24...Kf8 (Sindarov, 10s): Sindarov finds the only safe king move quickly"
+     ],
+     "final_material": {
+      "Gukesh": "1Q 4P",
+      "Sindarov": "1Q 4P"
+     },
+     "crowd_opinion": {
+      "youtube": {
+       "read": 190,
+       "picked_a_side": 15,
+       "backs_Gukesh_pct": 67,
+       "backs_Sindarov_pct": 33
+      }
+     }
+    },
+    {
+     "game": 5,
+     "date": "2026-11-29",
+     "white": "Sindarov",
+     "black": "Gukesh",
+     "result": "Sindarov won",
+     "moves": 47,
+     "opening": "King's Indian Attack (A05)",
+     "left_theory": "11...b5 by Gukesh",
+     "time_used_before_leaving_theory": {
+      "Gukesh": "38m 30s",
+      "Sindarov": "29m 47s"
+     },
+     "players": {
+      "Sindarov": {
+       "accuracy_pct": 98.5,
+       "inaccuracies": 1,
+       "mistakes": 0,
+       "blunders": 0,
+       "time_used": "2h 03m",
+       "longest_think": "25m 35s on 11.Nc4",
+       "lowest_clock_before_move_40_bonus": "12m 34s after 39.f5"
+      },
+      "Gukesh": {
+       "accuracy_pct": 95.8,
+       "inaccuracies": 0,
+       "mistakes": 0,
+       "blunders": 1,
+       "time_used": "2h 09m",
+       "longest_think": "32m 45s on 13...Nd5",
+       "lowest_clock_before_move_40_bonus": "31s after 39...gxf5"
+      }
+     },
+     "turning_points": [
+      "10...Rd8 (Gukesh, 25m 40s): Gukesh spends 25 minutes on a book move",
+      "13...Nd5 (Gukesh, 32m 45s): Gukesh burns 33 minutes before choosing Nd5",
+      "17.Ng5 (Sindarov, 21m 11s): Sindarov invests 21 minutes, finds the best move",
+      "31...Qd2 (Gukesh, 2m 35s): Gukesh's Qd2 turns a level endgame sour",
+      "36.Rxh7 (Sindarov, 10s): Sindarov grabs h7 pawn in ten seconds"
+     ],
+     "final_material": {
+      "Sindarov": "1R 3P",
+      "Gukesh": "1R 3P"
+     },
+     "crowd_opinion": {
+      "youtube": {
+       "read": 312,
+       "picked_a_side": 81,
+       "backs_Gukesh_pct": 35,
+       "backs_Sindarov_pct": 65
+      },
+      "bluesky": {
+       "read": 174,
+       "picked_a_side": 19,
+       "backs_Gukesh_pct": 11,
+       "backs_Sindarov_pct": 89
+      }
+     }
+    },
+    {
+     "game": 6,
+     "date": "2026-11-30",
+     "white": "Gukesh",
+     "black": "Sindarov",
+     "result": "Sindarov won",
+     "moves": 25,
+     "opening": "Sicilian Defense: Hyperaccelerated Dragon (B27)",
+     "left_theory": "8...Nb6 by Sindarov",
+     "time_used_before_leaving_theory": {
+      "Sindarov": "1m 15s",
+      "Gukesh": "3m 10s"
+     },
+     "players": {
+      "Gukesh": {
+       "accuracy_pct": 88.9,
+       "inaccuracies": 0,
+       "mistakes": 0,
+       "blunders": 2,
+       "time_used": "1h 53m",
+       "longest_think": "24m 31s on 11.exf6",
+       "lowest_clock_before_move_40_bonus": "6m 36s after 25.Bxc4"
+      },
+      "Sindarov": {
+       "accuracy_pct": 96.6,
+       "inaccuracies": 0,
+       "mistakes": 1,
+       "blunders": 0,
+       "time_used": "1h 36m",
+       "longest_think": "22m 18s on 16...Bd5",
+       "lowest_clock_before_move_40_bonus": "23m 58s after 25...Qxc4"
+      }
+     },
+     "turning_points": [
+      "8...Nb6 (Sindarov, 26s): Sindarov leaves theory with a quick Nb6",
+      "12...d5 (Sindarov, 17m 46s): Sindarov finds the only good move, d5",
+      "16...Bd5 (Sindarov, 22m 18s): Sindarov's longest think yields a solid Bd5",
+      "21.Qe2 (Gukesh, 49s): Quick queen retreat costs Gukesh dearly",
+      "23.Qg4 (Gukesh, 10m 13s): Gukesh's long think ends in costly Qg4 blunder"
+     ],
+     "final_material": {
+      "Gukesh": "1Q 2R 1B 1N 5P",
+      "Sindarov": "1Q 1R 2B 1N 6P"
+     },
+     "crowd_opinion": {
+      "youtube": {
+       "read": 305,
+       "picked_a_side": 110,
+       "backs_Gukesh_pct": 11,
+       "backs_Sindarov_pct": 89
+      }
+     }
     }
    ],
    "totals": {
     "Gukesh": {
-     "points": 1.5,
-     "accuracy_pct": 98.9,
+     "points": 2.0,
+     "accuracy_pct": 97.2,
      "share_of_time_by_phase_pct": {
-      "opening": 13.1,
-      "middlegame": 59.6,
-      "endgame": 27.3
+      "opening": 12.7,
+      "middlegame": 67.6,
+      "endgame": 19.7
      },
      "accuracy_by_think_length": {
-      "< 1 min": "99.5% over 44 moves",
-      "1–5 min": "98.1% over 19 moves",
-      "5–15 min": "98.5% over 14 moves",
-      "> 15 min": "97.8% over 4 moves"
+      "< 1 min": "98.6% over 83 moves",
+      "1–5 min": "95.6% over 41 moves",
+      "5–15 min": "96.0% over 29 moves",
+      "> 15 min": "95.1% over 9 moves"
      },
-     "accuracy_in_hard_positions": "100.0% over 6 moves",
-     "novelties_played": 1,
-     "average_time_used_before_leaving_theory": "14m 39s"
+     "accuracy_in_hard_positions": "89.1% over 12 moves",
+     "novelties_played": 2,
+     "average_time_used_before_leaving_theory": "14m 41s"
     },
     "Sindarov": {
-     "points": 1.5,
-     "accuracy_pct": 98.8,
+     "points": 4.0,
+     "accuracy_pct": 98.6,
      "share_of_time_by_phase_pct": {
-      "opening": 16.6,
-      "middlegame": 64.3,
-      "endgame": 19.2
+      "opening": 13.3,
+      "middlegame": 70.6,
+      "endgame": 16.2
      },
      "accuracy_by_think_length": {
-      "< 1 min": "99.5% over 40 moves",
-      "1–5 min": "98.4% over 25 moves",
-      "5–15 min": "97.6% over 11 moves",
-      "> 15 min": "97.1% over 5 moves"
+      "< 1 min": "99.4% over 79 moves",
+      "1–5 min": "97.9% over 53 moves",
+      "5–15 min": "97.9% over 22 moves",
+      "> 15 min": "96.5% over 10 moves"
      },
-     "accuracy_in_hard_positions": "100.0% over 10 moves",
-     "novelties_played": 2,
-     "average_time_used_before_leaving_theory": "15m 57s"
+     "accuracy_in_hard_positions": "98.4% over 26 moves",
+     "novelties_played": 4,
+     "average_time_used_before_leaving_theory": "13m 28s"
     }
    },
    "rating_model": {
@@ -284,15 +449,33 @@
       "Gukesh": 11.6,
       "Sindarov": 88.4,
       "tiebreak": 11.2
+     },
+     {
+      "stage": "After Game 4",
+      "Gukesh": 11.6,
+      "Sindarov": 88.4,
+      "tiebreak": 11.9
+     },
+     {
+      "stage": "After Game 5",
+      "Gukesh": 4.8,
+      "Sindarov": 95.2,
+      "tiebreak": 6.2
+     },
+     {
+      "stage": "After Game 6",
+      "Gukesh": 0.9,
+      "Sindarov": 99.1,
+      "tiebreak": 1.6
      }
     ],
     "next_game": {
-     "game": 4,
-     "white": "Gukesh",
-     "black": "Sindarov",
-     "white_win_pct": 12.2,
+     "game": 7,
+     "white": "Sindarov",
+     "black": "Gukesh",
+     "white_win_pct": 32.4,
      "draw_pct": 65.0,
-     "black_win_pct": 22.8
+     "black_win_pct": 2.6
     }
    },
    "records_and_firsts": [
@@ -307,7 +490,27 @@
     "Game 3: Sindarov set the most total thinking time in a game so far: 2h 26m (previous high 1h 44m).",
     "Sindarov's time used before leaving theory rose for the second game in a row (5m 17s → 7m 50s → 34m 45s).",
     "Game 3: the first time Sindarov got into time trouble (under 5 minutes before move 40).",
-    "Game 3 stayed in theory longest so far, until 14.a3 (previous deepest: move 13)."
+    "Game 3 stayed in theory longest so far, until 14.a3 (previous deepest: move 13).",
+    "Game 4: Sindarov set the least time used before leaving theory in any game so far: 1m 56s (previous low 5m 17s).",
+    "Game 4: Sindarov set the highest accuracy of the match so far: 99.3% (previous high 99.2%).",
+    "Sindarov's accuracy rose for the second game in a row (97.2% → 99.2% → 99.3%).",
+    "Sindarov's longest think rose for the second game in a row (10m 43s → 16m 06s → 17m 58s).",
+    "Game 4 left theory earliest so far, at 5...Nc6 (previous earliest: move 11).",
+    "Game 5: Gukesh set the most time used before leaving theory in any game so far: 38m 30s (previous high 25m 15s).",
+    "Game 5: Gukesh set the lowest accuracy of the match so far: 95.8% (previous low 97.5%).",
+    "Gukesh's time used before leaving theory rose for the second game in a row (1m 57s → 2m 30s → 38m 30s).",
+    "Gukesh's longest think rose for the second game in a row (15m 51s → 25m 19s → 32m 45s).",
+    "Game 5: Gukesh's first mistake of the match (engine-classified).",
+    "Game 5: Sindarov set the longest single think of the match so far (11.Nc4): 25m 35s (previous high 22m 52s).",
+    "Sindarov's longest think rose for the third game in a row (10m 43s → 16m 06s → 17m 58s → 25m 35s).",
+    "Game 5: the first decisive game of the match after 4 draws: Sindarov won.",
+    "Game 6: Gukesh set the lowest accuracy of the match so far: 88.9% (previous low 95.8%).",
+    "Gukesh's accuracy fell for the second game in a row (99.2% → 95.8% → 88.9%).",
+    "Game 6: Sindarov set the least time used before leaving theory in any game so far: 1m 15s (previous low 1m 56s).",
+    "Game 6: Sindarov set the lowest accuracy of the match so far: 96.6% (previous low 97.2%).",
+    "Sindarov's accuracy fell for the second game in a row (99.3% → 98.5% → 96.6%).",
+    "Game 6: Sindarov's first mistake of the match (engine-classified).",
+    "Game 6: the first time Sindarov let an opponent error go unpunished."
    ]
   }
  },
@@ -315,37 +518,52 @@
   "phase": "Both players spend most of their time in the middlegame",
   "pressure": "Neither player has slipped with under 10 minutes left",
   "think": "So far, longer thinks haven't meant more accurate moves",
-  "hard": "Both were near-perfect when only a few good moves existed"
+  "hard": "Sindarov has handled hard positions better (98.4% vs 89.1%)"
  },
  "prep": {
   "games": [
    1,
    2,
-   3
+   3,
+   4,
+   5,
+   6
   ],
   "players": {
    "Sindarov": [
     317,
     470,
-    2085
+    2085,
+    116,
+    1787,
+    75
    ],
    "Gukesh": [
     1515,
     1005,
-    117
+    117,
+    150,
+    2310,
+    190
    ]
   },
-  "headline": "Prep time is moving in opposite directions",
+  "headline": "Time used before leaving known theory, game by game",
   "text": {
    "Sindarov": [
     "5m 17s",
     "7m 50s",
-    "34m 45s"
+    "34m 45s",
+    "1m 56s",
+    "29m 47s",
+    "1m 15s"
    ],
    "Gukesh": [
     "25m 15s",
     "16m 45s",
-    "1m 57s"
+    "1m 57s",
+    "2m 30s",
+    "38m 30s",
+    "3m 10s"
    ]
   }
  },
@@ -372,19 +590,19 @@
    "id": "wIwJtPqz",
    "name": "Game 4",
    "startsAt": 1795874400000,
-   "finished": false
+   "finished": true
   },
   {
    "id": "ueVpeXxW",
    "name": "Game 5",
    "startsAt": 1795960800000,
-   "finished": false
+   "finished": true
   },
   {
    "id": "b0ACq4LF",
    "name": "Game 6",
    "startsAt": 1796047200000,
-   "finished": false
+   "finished": true
   },
   {
    "id": "OZYNuhhF",
@@ -810,16 +1028,16 @@
        "sindarov": "Sindarov, Javokhir"
       },
       "counts": {
-       "gukesh": 7,
-       "sindarov": 5,
+       "gukesh": 4,
+       "sindarov": 1,
        "none": 147
       }
      },
-     "comments": 159,
+     "comments": 152,
      "game_feel": {
-      "exciting": 23,
-      "boring": 10,
-      "none": 126
+      "exciting": 31,
+      "boring": 7,
+      "none": 114
      }
     }
    },
@@ -955,6 +1173,483 @@
     "label": "39.Bb4",
     "ply": 76
    }
+  },
+  {
+   "id": "game-04",
+   "round": "4.1",
+   "date": "2026.11.28",
+   "result": "1/2-1/2",
+   "white": {
+    "name": "Gukesh D",
+    "elo": "2710",
+    "short": "Gukesh",
+    "slot": 1
+   },
+   "black": {
+    "name": "Sindarov, Javokhir",
+    "elo": "2782",
+    "short": "Sindarov",
+    "slot": 2
+   },
+   "eco": "C43",
+   "opening_name": "Petrov's Defense: Modern Attack",
+   "plies": 67,
+   "novelty": {
+    "ply": 9,
+    "label": "5...Nc6",
+    "player": "Sindarov, Javokhir",
+    "side": "black"
+   },
+   "longest_think": {
+    "ply": 20,
+    "label": "11.a4",
+    "seconds": 1519
+   },
+   "critical_count": 5,
+   "accuracy": {
+    "white": 99.2,
+    "black": 99.3
+   },
+   "crowd": {
+    "youtube": {
+     "favours": {
+      "keys": {
+       "gukesh": "Gukesh D",
+       "sindarov": "Sindarov, Javokhir"
+      },
+      "counts": {
+       "gukesh": 10,
+       "sindarov": 5,
+       "none": 175
+      }
+     },
+     "comments": 190,
+     "game_feel": {
+      "exciting": 11,
+      "boring": 40,
+      "none": 139
+     }
+    },
+    "bluesky": {
+     "favours": {
+      "keys": {
+       "gukesh": "Gukesh D",
+       "sindarov": "Sindarov, Javokhir"
+      },
+      "counts": {
+       "gukesh": 4,
+       "sindarov": 1,
+       "none": 97
+      }
+     },
+     "comments": 102,
+     "game_feel": {
+      "exciting": 9,
+      "boring": 6,
+      "none": 87
+     }
+    }
+   },
+   "sparkline": [
+    52.7,
+    52.0,
+    51.8,
+    52.1,
+    54.3,
+    52.3,
+    53.3,
+    51.2,
+    52.0,
+    50.6,
+    51.5,
+    50.8,
+    51.6,
+    52.4,
+    51.8,
+    51.2,
+    50.7,
+    50.5,
+    50.5,
+    50.3,
+    50.9,
+    50.9,
+    51.4,
+    51.3,
+    51.3,
+    49.3,
+    49.8,
+    50.0,
+    50.6,
+    49.6,
+    51.1,
+    50.8,
+    51.3,
+    51.7,
+    51.0,
+    51.2,
+    52.0,
+    51.2,
+    50.1,
+    51.4,
+    50.6,
+    50.7,
+    50.5,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    51.8,
+    50.9,
+    51.8,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.3,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0
+   ],
+   "headline": "Precise Petrov draw ends in a queen-check repetition",
+   "tag": "Prep ended at 5...Nc6",
+   "moves_count": 34,
+   "lowest_clock": {
+    "side": "white",
+    "seconds": 391,
+    "label": "34.Qc8+",
+    "ply": 66
+   }
+  },
+  {
+   "id": "game-05",
+   "round": "5.1",
+   "date": "2026.11.29",
+   "result": "1-0",
+   "white": {
+    "name": "Sindarov, Javokhir",
+    "elo": "2782",
+    "short": "Sindarov",
+    "slot": 2
+   },
+   "black": {
+    "name": "Gukesh D",
+    "elo": "2710",
+    "short": "Gukesh",
+    "slot": 1
+   },
+   "eco": "A05",
+   "opening_name": "King's Indian Attack",
+   "plies": 93,
+   "novelty": {
+    "ply": 21,
+    "label": "11...b5",
+    "player": "Gukesh D",
+    "side": "black"
+   },
+   "longest_think": {
+    "ply": 25,
+    "label": "13...Nd5",
+    "seconds": 1965
+   },
+   "critical_count": 5,
+   "accuracy": {
+    "white": 98.5,
+    "black": 95.8
+   },
+   "crowd": {
+    "youtube": {
+     "favours": {
+      "keys": {
+       "gukesh": "Gukesh D",
+       "sindarov": "Sindarov, Javokhir"
+      },
+      "counts": {
+       "gukesh": 28,
+       "sindarov": 53,
+       "none": 231
+      }
+     },
+     "comments": 312,
+     "game_feel": {
+      "exciting": 27,
+      "boring": 2,
+      "none": 283
+     }
+    },
+    "bluesky": {
+     "favours": {
+      "keys": {
+       "gukesh": "Gukesh D",
+       "sindarov": "Sindarov, Javokhir"
+      },
+      "counts": {
+       "gukesh": 2,
+       "sindarov": 17,
+       "none": 155
+      }
+     },
+     "comments": 174,
+     "game_feel": {
+      "exciting": 22,
+      "boring": 8,
+      "none": 144
+     }
+    }
+   },
+   "sparkline": [
+    52.7,
+    52.4,
+    52.7,
+    51.9,
+    52.3,
+    51.9,
+    52.1,
+    51.6,
+    52.5,
+    50.5,
+    50.5,
+    49.6,
+    49.6,
+    49.1,
+    48.8,
+    48.7,
+    50.5,
+    49.6,
+    51.8,
+    49.1,
+    52.9,
+    52.4,
+    56.4,
+    55.3,
+    56.1,
+    54.2,
+    57.7,
+    57.2,
+    57.4,
+    54.0,
+    54.3,
+    54.1,
+    52.9,
+    54.3,
+    54.6,
+    53.4,
+    52.7,
+    53.4,
+    53.3,
+    52.1,
+    50.5,
+    50.8,
+    50.0,
+    50.0,
+    50.8,
+    50.0,
+    51.8,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    76.7,
+    73.5,
+    81.0,
+    81.6,
+    86.5,
+    88.7,
+    90.8,
+    88.8,
+    91.2,
+    91.4,
+    93.1,
+    87.3,
+    92.6,
+    92.6,
+    92.8,
+    93.0,
+    91.7,
+    91.4,
+    93.1,
+    92.0,
+    93.1,
+    93.4,
+    93.3,
+    93.7,
+    94.7,
+    94.5,
+    97.5,
+    97.5,
+    97.0,
+    97.5,
+    97.5,
+    97.5
+   ],
+   "headline": "One queen move undoes Gukesh's long defence against Sindarov",
+   "tag": "Sindarov won",
+   "moves_count": 47,
+   "lowest_clock": {
+    "side": "black",
+    "seconds": 31,
+    "label": "39...gxf5",
+    "ply": 77
+   }
+  },
+  {
+   "id": "game-06",
+   "round": "6.1",
+   "date": "2026.11.30",
+   "result": "0-1",
+   "white": {
+    "name": "Gukesh D",
+    "elo": "2710",
+    "short": "Gukesh",
+    "slot": 1
+   },
+   "black": {
+    "name": "Sindarov, Javokhir",
+    "elo": "2782",
+    "short": "Sindarov",
+    "slot": 2
+   },
+   "eco": "B27",
+   "opening_name": "Sicilian Defense: Hyperaccelerated Dragon",
+   "plies": 50,
+   "novelty": {
+    "ply": 15,
+    "label": "8...Nb6",
+    "player": "Sindarov, Javokhir",
+    "side": "black"
+   },
+   "longest_think": {
+    "ply": 20,
+    "label": "11.exf6",
+    "seconds": 1471
+   },
+   "critical_count": 5,
+   "accuracy": {
+    "white": 88.9,
+    "black": 96.6
+   },
+   "crowd": {
+    "youtube": {
+     "favours": {
+      "keys": {
+       "gukesh": "Gukesh D",
+       "sindarov": "Sindarov, Javokhir"
+      },
+      "counts": {
+       "gukesh": 12,
+       "sindarov": 98,
+       "none": 195
+      }
+     },
+     "comments": 305,
+     "game_feel": {
+      "exciting": 32,
+      "boring": 3,
+      "none": 270
+     }
+    },
+    "bluesky": {
+     "favours": {
+      "keys": {
+       "gukesh": "Gukesh D",
+       "sindarov": "Sindarov, Javokhir"
+      },
+      "counts": {
+       "gukesh": 2,
+       "sindarov": 92,
+       "none": 171
+      }
+     },
+     "comments": 265,
+     "game_feel": {
+      "exciting": 48,
+      "boring": 1,
+      "none": 216
+     }
+    }
+   },
+   "sparkline": [
+    52.7,
+    52.0,
+    55.2,
+    55.4,
+    56.9,
+    56.5,
+    56.3,
+    55.2,
+    55.0,
+    54.5,
+    54.5,
+    53.9,
+    53.7,
+    51.0,
+    52.4,
+    51.4,
+    51.9,
+    51.8,
+    52.3,
+    51.8,
+    51.8,
+    51.9,
+    51.1,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    48.7,
+    49.2,
+    45.4,
+    45.0,
+    45.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    50.0,
+    33.7,
+    45.3,
+    41.8,
+    42.7,
+    9.6,
+    7.3,
+    6.4,
+    5.2,
+    2.5,
+    2.5
+   ],
+   "headline": "Sindarov punishes two Gukesh blunders in a sharp Dragon",
+   "tag": "Sindarov won",
+   "moves_count": 25,
+   "lowest_clock": {
+    "side": "white",
+    "seconds": 396,
+    "label": "25.Bxc4",
+    "ply": 48
+   }
   }
  ],
  "patterns": {
@@ -963,34 +1658,34 @@
     "name": "Sindarov, Javokhir",
     "short": "Sindarov",
     "slot": 2,
-    "games": 3,
-    "points": 1.5,
-    "accuracy": 98.8,
+    "games": 6,
+    "points": 4.0,
+    "accuracy": 98.6,
     "time_share_by_phase": {
-     "opening": 16.6,
-     "middlegame": 64.3,
-     "endgame": 19.2
+     "opening": 13.3,
+     "middlegame": 70.6,
+     "endgame": 16.2
     },
     "time_by_phase": {
-     "opening": 2872,
-     "middlegame": 11150,
-     "endgame": 3322
+     "opening": 4850,
+     "middlegame": 25825,
+     "endgame": 5928
     },
     "accuracy_by_clock": [
      {
       "bucket": "> 60 min",
-      "moves": 22,
-      "accuracy": 97.7
+      "moves": 46,
+      "accuracy": 97.8
      },
      {
       "bucket": "30–60 min",
-      "moves": 7,
-      "accuracy": 96.5
+      "moves": 34,
+      "accuracy": 97.4
      },
      {
       "bucket": "10–30 min",
-      "moves": 44,
-      "accuracy": 99.7
+      "moves": 76,
+      "accuracy": 99.5
      },
      {
       "bucket": "< 10 min",
@@ -1001,35 +1696,35 @@
     "accuracy_by_think": [
      {
       "bucket": "< 1 min",
-      "moves": 40,
-      "accuracy": 99.5
+      "moves": 79,
+      "accuracy": 99.4
      },
      {
       "bucket": "1–5 min",
-      "moves": 25,
-      "accuracy": 98.4
+      "moves": 53,
+      "accuracy": 97.9
      },
      {
       "bucket": "5–15 min",
-      "moves": 11,
-      "accuracy": 97.6
+      "moves": 22,
+      "accuracy": 97.9
      },
      {
       "bucket": "> 15 min",
-      "moves": 5,
-      "accuracy": 97.1
+      "moves": 10,
+      "accuracy": 96.5
      }
     ],
     "accuracy_hard": {
-     "moves": 10,
-     "accuracy": 100.0
+     "moves": 26,
+     "accuracy": 98.4
     },
     "accuracy_easy": {
-     "moves": 72,
+     "moves": 139,
      "accuracy": 98.6
     },
-    "novelties_played": 2,
-    "avg_time_before_novelty": 957,
+    "novelties_played": 4,
+    "avg_time_before_novelty": 808,
     "per_game": [
      {
       "game_id": "game-01",
@@ -1069,15 +1764,58 @@
        "seconds": 966
       },
       "time_trouble_moves": 7
+     },
+     {
+      "game_id": "game-04",
+      "color": "black",
+      "accuracy": 99.3,
+      "acpl": 2,
+      "time_used": 6103,
+      "longest_think": {
+       "ply": 9,
+       "label": "5...Nc6",
+       "seconds": 1078
+      },
+      "time_trouble_moves": 0
+     },
+     {
+      "game_id": "game-05",
+      "color": "white",
+      "accuracy": 98.5,
+      "acpl": 8,
+      "time_used": 7394,
+      "longest_think": {
+       "ply": 20,
+       "label": "11.Nc4",
+       "seconds": 1535
+      },
+      "time_trouble_moves": 0
+     },
+     {
+      "game_id": "game-06",
+      "color": "black",
+      "accuracy": 96.6,
+      "acpl": 10,
+      "time_used": 5762,
+      "longest_think": {
+       "ply": 31,
+       "label": "16...Bd5",
+       "seconds": 1338
+      },
+      "time_trouble_moves": 0
      }
     ],
     "reactions": {
      "to_novelty": {
-      "count": 1,
-      "avg_spent": 1372,
-      "avg_ratio": 24.9
+      "count": 2,
+      "avg_spent": 817,
+      "avg_ratio": 14.6
      },
-     "to_errors": null,
+     "to_errors": {
+      "count": 3,
+      "avg_spent": 89,
+      "avg_ratio": 1.2
+     },
      "items": [
       {
        "trigger_ply": 25,
@@ -1094,6 +1832,70 @@
        "ratio": 24.9,
        "response_classification": null,
        "game_id": "game-01"
+      },
+      {
+       "trigger_ply": 21,
+       "trigger_label": "11...b5",
+       "trigger_kinds": [
+        "novelty"
+       ],
+       "trigger_side": "black",
+       "response_ply": 22,
+       "response_label": "12.Bf4",
+       "response_side": "white",
+       "spent": 262,
+       "usual": 59,
+       "ratio": 4.4,
+       "response_classification": null,
+       "game_id": "game-05"
+      },
+      {
+       "trigger_ply": 61,
+       "trigger_label": "31...Qd2",
+       "trigger_kinds": [
+        "blunder"
+       ],
+       "trigger_side": "black",
+       "response_ply": 62,
+       "response_label": "32.Qxd2",
+       "response_side": "white",
+       "spent": 97,
+       "usual": 59,
+       "ratio": 1.6,
+       "response_classification": null,
+       "game_id": "game-05"
+      },
+      {
+       "trigger_ply": 40,
+       "trigger_label": "21.Qe2",
+       "trigger_kinds": [
+        "blunder"
+       ],
+       "trigger_side": "white",
+       "response_ply": 41,
+       "response_label": "21...Nac4",
+       "response_side": "black",
+       "spent": 83,
+       "usual": 87,
+       "ratio": 1.0,
+       "response_classification": "mistake",
+       "game_id": "game-06"
+      },
+      {
+       "trigger_ply": 44,
+       "trigger_label": "23.Qg4",
+       "trigger_kinds": [
+        "blunder"
+       ],
+       "trigger_side": "white",
+       "response_ply": 45,
+       "response_label": "23...Na4",
+       "response_side": "black",
+       "spent": 88,
+       "usual": 87,
+       "ratio": 1.0,
+       "response_classification": null,
+       "game_id": "game-06"
       }
      ]
     },
@@ -1147,83 +1949,133 @@
       "clock_gap_before": -1968,
       "clock_gap_after": -1708,
       "game_id": "game-03"
+     },
+     {
+      "player_side": "black",
+      "novelty_ply": 9,
+      "novelty_label": "5...Nc6",
+      "end_ply": 28,
+      "end_label": "15.Nd4",
+      "moves_measured": 10,
+      "truncated": false,
+      "eval_before": -0.07,
+      "eval_after": 0.04,
+      "win_chance_before": 49.4,
+      "win_chance_after": 50.4,
+      "win_chance_change": 1.0,
+      "clock_before": {
+       "black": 7084,
+       "white": 7050
+      },
+      "clock_after": {
+       "black": 2949,
+       "white": 3522
+      },
+      "clock_gap_before": 34,
+      "clock_gap_after": -573,
+      "game_id": "game-04"
+     },
+     {
+      "player_side": "black",
+      "novelty_ply": 15,
+      "novelty_label": "8...Nb6",
+      "end_ply": 34,
+      "end_label": "18.Nc5",
+      "moves_measured": 10,
+      "truncated": false,
+      "eval_before": -0.15,
+      "eval_after": 0.0,
+      "win_chance_before": 48.6,
+      "win_chance_after": 50.0,
+      "win_chance_change": 1.4,
+      "clock_before": {
+       "black": 7125,
+       "white": 7010
+      },
+      "clock_after": {
+       "black": 2804,
+       "white": 2095
+      },
+      "clock_gap_before": 115,
+      "clock_gap_after": 709,
+      "game_id": "game-06"
      }
     ],
-    "missed_chances": 0,
+    "missed_chances": 1,
     "opponent_missed_chances": 0,
-    "errors_punished": 0
+    "errors_punished": 2
    },
    "Gukesh D": {
     "name": "Gukesh D",
     "short": "Gukesh",
     "slot": 1,
-    "games": 3,
-    "points": 1.5,
-    "accuracy": 98.9,
+    "games": 6,
+    "points": 2.0,
+    "accuracy": 97.2,
     "time_share_by_phase": {
-     "opening": 13.1,
-     "middlegame": 59.6,
-     "endgame": 27.3
+     "opening": 12.7,
+     "middlegame": 67.6,
+     "endgame": 19.7
     },
     "time_by_phase": {
-     "opening": 2637,
-     "middlegame": 12029,
-     "endgame": 5521
+     "opening": 5287,
+     "middlegame": 28111,
+     "endgame": 8196
     },
     "accuracy_by_clock": [
      {
       "bucket": "> 60 min",
-      "moves": 20,
-      "accuracy": 98.3
+      "moves": 39,
+      "accuracy": 97.6
      },
      {
       "bucket": "30–60 min",
-      "moves": 11,
-      "accuracy": 98.4
+      "moves": 30,
+      "accuracy": 98.6
      },
      {
       "bucket": "10–30 min",
-      "moves": 34,
-      "accuracy": 99.0
+      "moves": 59,
+      "accuracy": 95.4
      },
      {
       "bucket": "< 10 min",
-      "moves": 17,
-      "accuracy": 99.8
+      "moves": 36,
+      "accuracy": 98.7
      }
     ],
     "accuracy_by_think": [
      {
       "bucket": "< 1 min",
-      "moves": 44,
-      "accuracy": 99.5
+      "moves": 83,
+      "accuracy": 98.6
      },
      {
       "bucket": "1–5 min",
-      "moves": 19,
-      "accuracy": 98.1
+      "moves": 41,
+      "accuracy": 95.6
      },
      {
       "bucket": "5–15 min",
-      "moves": 14,
-      "accuracy": 98.5
+      "moves": 29,
+      "accuracy": 96.0
      },
      {
       "bucket": "> 15 min",
-      "moves": 4,
-      "accuracy": 97.8
+      "moves": 9,
+      "accuracy": 95.1
      }
     ],
     "accuracy_hard": {
-     "moves": 6,
-     "accuracy": 100.0
+     "moves": 12,
+     "accuracy": 89.1
     },
     "accuracy_easy": {
-     "moves": 76,
-     "accuracy": 98.8
+     "moves": 152,
+     "accuracy": 97.9
     },
-    "novelties_played": 1,
-    "avg_time_before_novelty": 879,
+    "novelties_played": 2,
+    "avg_time_before_novelty": 881,
     "per_game": [
      {
       "game_id": "game-01",
@@ -1263,15 +2115,58 @@
        "seconds": 951
       },
       "time_trouble_moves": 1
+     },
+     {
+      "game_id": "game-04",
+      "color": "white",
+      "accuracy": 99.2,
+      "acpl": 2,
+      "time_used": 6809,
+      "longest_think": {
+       "ply": 20,
+       "label": "11.a4",
+       "seconds": 1519
+      },
+      "time_trouble_moves": 0
+     },
+     {
+      "game_id": "game-05",
+      "color": "black",
+      "accuracy": 95.8,
+      "acpl": 25,
+      "time_used": 7794,
+      "longest_think": {
+       "ply": 25,
+       "label": "13...Nd5",
+       "seconds": 1965
+      },
+      "time_trouble_moves": 6
+     },
+     {
+      "game_id": "game-06",
+      "color": "white",
+      "accuracy": 88.9,
+      "acpl": 62,
+      "time_used": 6804,
+      "longest_think": {
+       "ply": 20,
+       "label": "11.exf6",
+       "seconds": 1471
+      },
+      "time_trouble_moves": 0
      }
     ],
     "reactions": {
      "to_novelty": {
-      "count": 2,
-      "avg_spent": 422,
-      "avg_ratio": 2.9
+      "count": 4,
+      "avg_spent": 224,
+      "avg_ratio": 1.5
      },
-     "to_errors": null,
+     "to_errors": {
+      "count": 2,
+      "avg_spent": 136,
+      "avg_ratio": 1.1
+     },
      "items": [
       {
        "trigger_ply": 21,
@@ -1304,6 +2199,70 @@
        "ratio": 0.2,
        "response_classification": null,
        "game_id": "game-03"
+      },
+      {
+       "trigger_ply": 9,
+       "trigger_label": "5...Nc6",
+       "trigger_kinds": [
+        "novelty"
+       ],
+       "trigger_side": "black",
+       "response_ply": 10,
+       "response_label": "6.O-O",
+       "response_side": "white",
+       "spent": 10,
+       "usual": 72,
+       "ratio": 0.1,
+       "response_classification": null,
+       "game_id": "game-04"
+      },
+      {
+       "trigger_ply": 72,
+       "trigger_label": "37.f4",
+       "trigger_kinds": [
+        "inaccuracy"
+       ],
+       "trigger_side": "white",
+       "response_ply": 73,
+       "response_label": "37...Rd8",
+       "response_side": "black",
+       "spent": 74,
+       "usual": 48,
+       "ratio": 1.5,
+       "response_classification": null,
+       "game_id": "game-05"
+      },
+      {
+       "trigger_ply": 15,
+       "trigger_label": "8...Nb6",
+       "trigger_kinds": [
+        "novelty"
+       ],
+       "trigger_side": "black",
+       "response_ply": 16,
+       "response_label": "9.Qf4",
+       "response_side": "white",
+       "spent": 43,
+       "usual": 254,
+       "ratio": 0.2,
+       "response_classification": null,
+       "game_id": "game-06"
+      },
+      {
+       "trigger_ply": 41,
+       "trigger_label": "21...Nac4",
+       "trigger_kinds": [
+        "mistake"
+       ],
+       "trigger_side": "black",
+       "response_ply": 42,
+       "response_label": "22.Rde1",
+       "response_side": "white",
+       "spent": 199,
+       "usual": 254,
+       "ratio": 0.8,
+       "response_classification": null,
+       "game_id": "game-06"
       }
      ]
     },
@@ -1332,62 +2291,87 @@
       "clock_gap_before": -1198,
       "clock_gap_after": -696,
       "game_id": "game-01"
+     },
+     {
+      "player_side": "black",
+      "novelty_ply": 21,
+      "novelty_label": "11...b5",
+      "end_ply": 40,
+      "end_label": "21.Bxd5",
+      "moves_measured": 10,
+      "truncated": false,
+      "eval_before": -0.26,
+      "eval_after": -0.09,
+      "win_chance_before": 47.6,
+      "win_chance_after": 49.2,
+      "win_chance_change": 1.6,
+      "clock_before": {
+       "black": 4890,
+       "white": 5413
+      },
+      "clock_after": {
+       "black": 1449,
+       "white": 2276
+      },
+      "clock_gap_before": -523,
+      "clock_gap_after": -827,
+      "game_id": "game-05"
      }
     ],
     "missed_chances": 0,
-    "opponent_missed_chances": 0,
-    "errors_punished": 0
+    "opponent_missed_chances": 1,
+    "errors_punished": 1
    }
   },
   "insights": [
    {
     "player": "Sindarov, Javokhir",
     "kind": "time_budget",
-    "text": "64% of Sindarov's thinking time went into the middlegame.",
+    "text": "71% of Sindarov's thinking time went into the middlegame.",
     "evidence": {
-     "opening": 16.6,
-     "middlegame": 64.3,
-     "endgame": 19.2
+     "opening": 13.3,
+     "middlegame": 70.6,
+     "endgame": 16.2
     }
    },
    {
     "player": "Sindarov, Javokhir",
     "kind": "long_thinks",
-    "text": "After thinks of over 15 minutes, Sindarov averaged 97% accuracy (vs 100% on moves under a minute).",
+    "text": "After thinks of over 15 minutes, Sindarov averaged 96% accuracy (vs 99% on moves under a minute).",
     "evidence": [
      {
       "bucket": "< 1 min",
-      "moves": 40,
-      "accuracy": 99.5
+      "moves": 79,
+      "accuracy": 99.4
      },
      {
       "bucket": "1–5 min",
-      "moves": 25,
-      "accuracy": 98.4
+      "moves": 53,
+      "accuracy": 97.9
      },
      {
       "bucket": "5–15 min",
-      "moves": 11,
-      "accuracy": 97.6
+      "moves": 22,
+      "accuracy": 97.9
      },
      {
       "bucket": "> 15 min",
-      "moves": 5,
-      "accuracy": 97.1
+      "moves": 10,
+      "accuracy": 96.5
      }
     ]
    },
    {
     "player": "Sindarov, Javokhir",
     "kind": "difficulty",
-    "text": "In positions with few good options, Sindarov scored 100% accuracy, vs 99% in easier positions.",
+    "text": "In positions with few good options, Sindarov scored 98% accuracy, vs 99% in easier positions.",
     "evidence": {
      "hard": {
-      "moves": 10,
-      "accuracy": 100.0
+      "moves": 26,
+      "accuracy": 98.4
      },
      "easy": {
-      "moves": 72,
+      "moves": 139,
       "accuracy": 98.6
      }
     }
@@ -1395,11 +2379,21 @@
    {
     "player": "Sindarov, Javokhir",
     "kind": "reaction_novelty",
-    "text": "Facing the opponent's novelty, Sindarov thought 22m 52s, 24.9× Sindarov's usual think in that game.",
+    "text": "Facing 2 opponent novelties, Sindarov thought 13m 37s on average, 14.6× Sindarov's usual think.",
     "evidence": {
-     "count": 1,
-     "avg_spent": 1372,
-     "avg_ratio": 24.9
+     "count": 2,
+     "avg_spent": 817,
+     "avg_ratio": 14.6
+    }
+   },
+   {
+    "player": "Sindarov, Javokhir",
+    "kind": "reaction_errors",
+    "text": "When the opponent slipped, Sindarov took 1m 29s on average to answer (1.2× usual), over 3 moves.",
+    "evidence": {
+     "count": 3,
+     "avg_spent": 89,
+     "avg_ratio": 1.2
     }
    },
    {
@@ -1464,73 +2458,151 @@
    },
    {
     "player": "Sindarov, Javokhir",
-    "kind": "prep",
-    "text": "Sindarov used on average 15m 57s before the game left known theory.",
+    "kind": "prep_payoff",
+    "text": "Game 4: 10 moves after Sindarov left theory with 5...Nc6, the position barely moved; on the clock Sindarov went from 34s ahead to 9m 33s behind.",
     "evidence": {
-     "avg_seconds": 957,
-     "games": 3
+     "player_side": "black",
+     "novelty_ply": 9,
+     "novelty_label": "5...Nc6",
+     "end_ply": 28,
+     "end_label": "15.Nd4",
+     "moves_measured": 10,
+     "truncated": false,
+     "eval_before": -0.07,
+     "eval_after": 0.04,
+     "win_chance_before": 49.4,
+     "win_chance_after": 50.4,
+     "win_chance_change": 1.0,
+     "clock_before": {
+      "black": 7084,
+      "white": 7050
+     },
+     "clock_after": {
+      "black": 2949,
+      "white": 3522
+     },
+     "clock_gap_before": 34,
+     "clock_gap_after": -573,
+     "game_id": "game-04"
+    }
+   },
+   {
+    "player": "Sindarov, Javokhir",
+    "kind": "prep_payoff",
+    "text": "Game 6: 10 moves after Sindarov left theory with 8...Nb6, the position barely moved; on the clock Sindarov went from 1m 55s ahead to 11m 49s ahead.",
+    "evidence": {
+     "player_side": "black",
+     "novelty_ply": 15,
+     "novelty_label": "8...Nb6",
+     "end_ply": 34,
+     "end_label": "18.Nc5",
+     "moves_measured": 10,
+     "truncated": false,
+     "eval_before": -0.15,
+     "eval_after": 0.0,
+     "win_chance_before": 48.6,
+     "win_chance_after": 50.0,
+     "win_chance_change": 1.4,
+     "clock_before": {
+      "black": 7125,
+      "white": 7010
+     },
+     "clock_after": {
+      "black": 2804,
+      "white": 2095
+     },
+     "clock_gap_before": 115,
+     "clock_gap_after": 709,
+     "game_id": "game-06"
+    }
+   },
+   {
+    "player": "Sindarov, Javokhir",
+    "kind": "missed_chances",
+    "text": "Sindarov let 1 opponent error go unpunished.",
+    "evidence": {
+     "missed": 1
+    }
+   },
+   {
+    "player": "Sindarov, Javokhir",
+    "kind": "prep",
+    "text": "Sindarov used on average 13m 28s before the game left known theory.",
+    "evidence": {
+     "avg_seconds": 808,
+     "games": 6
     }
    },
    {
     "player": "Gukesh D",
     "kind": "time_budget",
-    "text": "60% of Gukesh's thinking time went into the middlegame.",
+    "text": "68% of Gukesh's thinking time went into the middlegame.",
     "evidence": {
-     "opening": 13.1,
-     "middlegame": 59.6,
-     "endgame": 27.3
+     "opening": 12.7,
+     "middlegame": 67.6,
+     "endgame": 19.7
     }
    },
    {
     "player": "Gukesh D",
     "kind": "long_thinks",
-    "text": "After thinks of over 15 minutes, Gukesh averaged 98% accuracy (vs 100% on moves under a minute).",
+    "text": "After thinks of over 15 minutes, Gukesh averaged 95% accuracy (vs 99% on moves under a minute).",
     "evidence": [
      {
       "bucket": "< 1 min",
-      "moves": 44,
-      "accuracy": 99.5
+      "moves": 83,
+      "accuracy": 98.6
      },
      {
       "bucket": "1–5 min",
-      "moves": 19,
-      "accuracy": 98.1
+      "moves": 41,
+      "accuracy": 95.6
      },
      {
       "bucket": "5–15 min",
-      "moves": 14,
-      "accuracy": 98.5
+      "moves": 29,
+      "accuracy": 96.0
      },
      {
       "bucket": "> 15 min",
-      "moves": 4,
-      "accuracy": 97.8
+      "moves": 9,
+      "accuracy": 95.1
      }
     ]
    },
    {
     "player": "Gukesh D",
     "kind": "difficulty",
-    "text": "In positions with few good options, Gukesh scored 100% accuracy, vs 99% in easier positions.",
+    "text": "In positions with few good options, Gukesh scored 89% accuracy, vs 98% in easier positions.",
     "evidence": {
      "hard": {
-      "moves": 6,
-      "accuracy": 100.0
+      "moves": 12,
+      "accuracy": 89.1
      },
      "easy": {
-      "moves": 76,
-      "accuracy": 98.8
+      "moves": 152,
+      "accuracy": 97.9
      }
     }
    },
    {
     "player": "Gukesh D",
     "kind": "reaction_novelty",
-    "text": "Facing 2 opponent novelties, Gukesh thought 7m 02s on average, 2.9× Gukesh's usual think.",
+    "text": "Facing 4 opponent novelties, Gukesh thought 3m 44s on average, 1.5× Gukesh's usual think.",
+    "evidence": {
+     "count": 4,
+     "avg_spent": 224,
+     "avg_ratio": 1.5
+    }
+   },
+   {
+    "player": "Gukesh D",
+    "kind": "reaction_errors",
+    "text": "When the opponent slipped, Gukesh took 2m 16s on average to answer (1.1× usual), over 2 moves.",
     "evidence": {
      "count": 2,
-     "avg_spent": 422,
-     "avg_ratio": 2.9
+     "avg_spent": 136,
+     "avg_ratio": 1.1
     }
    },
    {
@@ -1565,11 +2637,41 @@
    },
    {
     "player": "Gukesh D",
-    "kind": "prep",
-    "text": "Gukesh used on average 14m 39s before the game left known theory.",
+    "kind": "prep_payoff",
+    "text": "Game 5: 10 moves after Gukesh left theory with 11...b5, the position barely moved; on the clock Gukesh went from 8m 43s behind to 13m 47s behind.",
     "evidence": {
-     "avg_seconds": 879,
-     "games": 3
+     "player_side": "black",
+     "novelty_ply": 21,
+     "novelty_label": "11...b5",
+     "end_ply": 40,
+     "end_label": "21.Bxd5",
+     "moves_measured": 10,
+     "truncated": false,
+     "eval_before": -0.26,
+     "eval_after": -0.09,
+     "win_chance_before": 47.6,
+     "win_chance_after": 49.2,
+     "win_chance_change": 1.6,
+     "clock_before": {
+      "black": 4890,
+      "white": 5413
+     },
+     "clock_after": {
+      "black": 1449,
+      "white": 2276
+     },
+     "clock_gap_before": -523,
+     "clock_gap_after": -827,
+     "game_id": "game-05"
+    }
+   },
+   {
+    "player": "Gukesh D",
+    "kind": "prep",
+    "text": "Gukesh used on average 14m 41s before the game left known theory.",
+    "evidence": {
+     "avg_seconds": 881,
+     "games": 6
     }
    }
   ],
@@ -5128,6 +6230,3156 @@
     1007,
     false,
     null
+   ],
+   [
+    "game-04",
+    0,
+    "1.e4",
+    "Gukesh D",
+    "white",
+    7,
+    0.0,
+    100.0,
+    "opening",
+    0.011,
+    7200,
+    true,
+    null
+   ],
+   [
+    "game-04",
+    1,
+    "1...e5",
+    "Sindarov, Javokhir",
+    "black",
+    17,
+    0.0,
+    100.0,
+    "opening",
+    0.011,
+    7200,
+    true,
+    null
+   ],
+   [
+    "game-04",
+    2,
+    "2.Nf3",
+    "Gukesh D",
+    "white",
+    8,
+    0.0,
+    100.0,
+    "opening",
+    0.025,
+    7193,
+    true,
+    null
+   ],
+   [
+    "game-04",
+    3,
+    "2...Nf6",
+    "Sindarov, Javokhir",
+    "black",
+    25,
+    2.2,
+    90.6,
+    "opening",
+    0.271,
+    7183,
+    true,
+    null
+   ],
+   [
+    "game-04",
+    4,
+    "3.d4",
+    "Gukesh D",
+    "white",
+    70,
+    2.02,
+    91.3,
+    "opening",
+    0.291,
+    7185,
+    true,
+    null
+   ],
+   [
+    "game-04",
+    5,
+    "3...Nxe4",
+    "Sindarov, Javokhir",
+    "black",
+    39,
+    0.0,
+    100.0,
+    "opening",
+    0.069,
+    7158,
+    true,
+    null
+   ],
+   [
+    "game-04",
+    6,
+    "4.dxe5",
+    "Gukesh D",
+    "white",
+    58,
+    2.11,
+    90.9,
+    "opening",
+    0.127,
+    7115,
+    true,
+    null
+   ],
+   [
+    "game-04",
+    7,
+    "4...d5",
+    "Sindarov, Javokhir",
+    "black",
+    35,
+    0.0,
+    100.0,
+    "opening",
+    0.264,
+    7119,
+    true,
+    null
+   ],
+   [
+    "game-04",
+    8,
+    "5.Be2",
+    "Gukesh D",
+    "white",
+    7,
+    1.38,
+    94.0,
+    "opening",
+    0.023,
+    7057,
+    true,
+    null
+   ],
+   [
+    "game-04",
+    9,
+    "5...Nc6",
+    "Sindarov, Javokhir",
+    "black",
+    1078,
+    0.0,
+    100.0,
+    "middlegame",
+    0.014,
+    7084,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    10,
+    "6.O-O",
+    "Gukesh D",
+    "white",
+    10,
+    0.0,
+    100.0,
+    "middlegame",
+    0.051,
+    7050,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    11,
+    "6...a6",
+    "Sindarov, Javokhir",
+    "black",
+    191,
+    0.73,
+    96.8,
+    "middlegame",
+    0.007,
+    6006,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    12,
+    "7.Nc3",
+    "Gukesh D",
+    "white",
+    344,
+    0.0,
+    100.0,
+    "middlegame",
+    0.011,
+    7040,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    13,
+    "7...Be6",
+    "Sindarov, Javokhir",
+    "black",
+    667,
+    0.0,
+    100.0,
+    "middlegame",
+    0.38,
+    5815,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    14,
+    "8.Be3",
+    "Gukesh D",
+    "white",
+    370,
+    0.55,
+    97.6,
+    "middlegame",
+    0.009,
+    6696,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    15,
+    "8...Be7",
+    "Sindarov, Javokhir",
+    "black",
+    151,
+    0.0,
+    100.0,
+    "middlegame",
+    0.025,
+    5148,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    16,
+    "9.Qb1",
+    "Gukesh D",
+    "white",
+    7,
+    0.19,
+    99.2,
+    "middlegame",
+    0.007,
+    6326,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    17,
+    "9...Nxc3",
+    "Sindarov, Javokhir",
+    "black",
+    464,
+    0.0,
+    100.0,
+    "middlegame",
+    0.173,
+    4997,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    18,
+    "10.bxc3",
+    "Gukesh D",
+    "white",
+    6,
+    0.0,
+    100.0,
+    "middlegame",
+    0.25,
+    6319,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    19,
+    "10...Qc8",
+    "Sindarov, Javokhir",
+    "black",
+    10,
+    0.64,
+    97.1,
+    "middlegame",
+    0.137,
+    4533,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    20,
+    "11.a4",
+    "Gukesh D",
+    "white",
+    1519,
+    0.0,
+    100.0,
+    "middlegame",
+    0.0,
+    6313,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    21,
+    "11...b6",
+    "Sindarov, Javokhir",
+    "black",
+    689,
+    0.46,
+    98.0,
+    "middlegame",
+    0.002,
+    4523,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    22,
+    "12.h3",
+    "Gukesh D",
+    "white",
+    562,
+    0.0,
+    100.0,
+    "middlegame",
+    0.007,
+    4794,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    23,
+    "12...O-O",
+    "Sindarov, Javokhir",
+    "black",
+    55,
+    0.0,
+    100.0,
+    "middlegame",
+    0.016,
+    3834,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    24,
+    "13.Re1",
+    "Gukesh D",
+    "white",
+    204,
+    2.03,
+    91.3,
+    "middlegame",
+    0.032,
+    4232,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    25,
+    "13...f6",
+    "Sindarov, Javokhir",
+    "black",
+    825,
+    0.0,
+    100.0,
+    "middlegame",
+    0.044,
+    3779,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    26,
+    "14.exf6",
+    "Gukesh D",
+    "white",
+    86,
+    0.0,
+    100.0,
+    "middlegame",
+    0.01,
+    4028,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    27,
+    "14...Bxf6",
+    "Sindarov, Javokhir",
+    "black",
+    5,
+    0.0,
+    100.0,
+    "middlegame",
+    0.18,
+    2954,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    28,
+    "15.Nd4",
+    "Gukesh D",
+    "white",
+    420,
+    1.01,
+    95.5,
+    "middlegame",
+    0.016,
+    3942,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    29,
+    "15...Nxd4",
+    "Sindarov, Javokhir",
+    "black",
+    133,
+    1.47,
+    93.6,
+    "middlegame",
+    0.041,
+    2949,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    30,
+    "16.Bxd4",
+    "Gukesh D",
+    "white",
+    116,
+    0.27,
+    98.8,
+    "middlegame",
+    0.096,
+    3522,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    31,
+    "16...Qd7",
+    "Sindarov, Javokhir",
+    "black",
+    150,
+    0.46,
+    97.9,
+    "middlegame",
+    0.014,
+    2816,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    32,
+    "17.a5",
+    "Gukesh D",
+    "white",
+    504,
+    0.0,
+    100.0,
+    "middlegame",
+    0.018,
+    3406,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    33,
+    "17...b5",
+    "Sindarov, Javokhir",
+    "black",
+    329,
+    0.0,
+    100.0,
+    "middlegame",
+    0.014,
+    2666,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    34,
+    "18.Qb4",
+    "Gukesh D",
+    "white",
+    16,
+    0.0,
+    100.0,
+    "middlegame",
+    0.005,
+    2902,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    35,
+    "18...Bf5",
+    "Sindarov, Javokhir",
+    "black",
+    475,
+    0.82,
+    96.4,
+    "middlegame",
+    0.005,
+    2337,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    36,
+    "19.Bf3",
+    "Gukesh D",
+    "white",
+    296,
+    0.82,
+    96.4,
+    "middlegame",
+    0.002,
+    2886,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    37,
+    "19...Bxd4",
+    "Sindarov, Javokhir",
+    "black",
+    137,
+    0.0,
+    100.0,
+    "middlegame",
+    0.146,
+    1862,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    38,
+    "20.cxd4",
+    "Gukesh D",
+    "white",
+    72,
+    0.0,
+    100.0,
+    "middlegame",
+    0.094,
+    2590,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    39,
+    "20...Rae8",
+    "Sindarov, Javokhir",
+    "black",
+    12,
+    0.0,
+    100.0,
+    "middlegame",
+    0.642,
+    1725,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    40,
+    "21.Rxe8",
+    "Gukesh D",
+    "white",
+    878,
+    0.0,
+    100.0,
+    "middlegame",
+    0.001,
+    2518,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    41,
+    "21...Rxe8",
+    "Sindarov, Javokhir",
+    "black",
+    21,
+    0.0,
+    100.0,
+    "middlegame",
+    0.25,
+    1713,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    42,
+    "22.Re1",
+    "Gukesh D",
+    "white",
+    19,
+    0.46,
+    98.0,
+    "endgame",
+    0.0,
+    1640,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    43,
+    "22...Rxe1+",
+    "Sindarov, Javokhir",
+    "black",
+    151,
+    0.0,
+    100.0,
+    "endgame",
+    0.071,
+    1692,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    44,
+    "23.Qxe1",
+    "Gukesh D",
+    "white",
+    1,
+    0.0,
+    100.0,
+    "endgame",
+    0.25,
+    1621,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    45,
+    "23...Bxc2",
+    "Sindarov, Javokhir",
+    "black",
+    33,
+    0.0,
+    100.0,
+    "endgame",
+    0.449,
+    1541,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    46,
+    "24.Bxd5+",
+    "Gukesh D",
+    "white",
+    875,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    1620,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    47,
+    "24...Kf8",
+    "Sindarov, Javokhir",
+    "black",
+    10,
+    0.0,
+    100.0,
+    "endgame",
+    1.0,
+    1508,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    48,
+    "25.Qb4+",
+    "Gukesh D",
+    "white",
+    6,
+    0.0,
+    100.0,
+    "endgame",
+    0.023,
+    745,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    49,
+    "25...Qe7",
+    "Sindarov, Javokhir",
+    "black",
+    29,
+    0.0,
+    100.0,
+    "endgame",
+    0.864,
+    1498,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    50,
+    "26.Qc3",
+    "Gukesh D",
+    "white",
+    148,
+    0.0,
+    100.0,
+    "endgame",
+    0.25,
+    739,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    51,
+    "26...Be4",
+    "Sindarov, Javokhir",
+    "black",
+    97,
+    0.0,
+    100.0,
+    "endgame",
+    0.647,
+    1469,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    52,
+    "27.Bxe4",
+    "Gukesh D",
+    "white",
+    28,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    591,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    53,
+    "27...Qxe4",
+    "Sindarov, Javokhir",
+    "black",
+    4,
+    0.0,
+    100.0,
+    "endgame",
+    0.25,
+    1372,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    54,
+    "28.Qxc7",
+    "Gukesh D",
+    "white",
+    15,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    563,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    55,
+    "28...Qxd4",
+    "Sindarov, Javokhir",
+    "black",
+    202,
+    0.0,
+    100.0,
+    "endgame",
+    0.387,
+    1368,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    56,
+    "29.g3",
+    "Gukesh D",
+    "white",
+    94,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    548,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    57,
+    "29...Qf6",
+    "Sindarov, Javokhir",
+    "black",
+    50,
+    0.0,
+    100.0,
+    "endgame",
+    0.25,
+    1166,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    58,
+    "30.Qc8+",
+    "Gukesh D",
+    "white",
+    18,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    454,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    59,
+    "30...Kf7",
+    "Sindarov, Javokhir",
+    "black",
+    3,
+    0.0,
+    100.0,
+    "endgame",
+    0.064,
+    1116,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    60,
+    "31.Qb7+",
+    "Gukesh D",
+    "white",
+    34,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    436,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    61,
+    "31...Kf8",
+    "Sindarov, Javokhir",
+    "black",
+    5,
+    0.0,
+    100.0,
+    "endgame",
+    0.125,
+    1113,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    62,
+    "32.Qc8+",
+    "Gukesh D",
+    "white",
+    3,
+    0.28,
+    98.8,
+    "endgame",
+    0.002,
+    402,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    63,
+    "32...Kf7",
+    "Sindarov, Javokhir",
+    "black",
+    5,
+    0.0,
+    100.0,
+    "endgame",
+    0.062,
+    1108,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    64,
+    "33.Qb7+",
+    "Gukesh D",
+    "white",
+    4,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    399,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    65,
+    "33...Kf8",
+    "Sindarov, Javokhir",
+    "black",
+    6,
+    0.0,
+    100.0,
+    "endgame",
+    0.125,
+    1103,
+    false,
+    null
+   ],
+   [
+    "game-04",
+    66,
+    "34.Qc8+",
+    "Gukesh D",
+    "white",
+    4,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    395,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    0,
+    "1.Nf3",
+    "Sindarov, Javokhir",
+    "white",
+    4,
+    0.28,
+    98.8,
+    "opening",
+    0.011,
+    7200,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    1,
+    "1...d5",
+    "Gukesh D",
+    "black",
+    13,
+    0.0,
+    100.0,
+    "opening",
+    0.007,
+    7200,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    2,
+    "2.g3",
+    "Sindarov, Javokhir",
+    "white",
+    10,
+    0.74,
+    96.7,
+    "opening",
+    0.018,
+    7196,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    3,
+    "2...Nf6",
+    "Gukesh D",
+    "black",
+    597,
+    0.37,
+    98.4,
+    "opening",
+    0.002,
+    7187,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    4,
+    "3.Bg2",
+    "Sindarov, Javokhir",
+    "white",
+    11,
+    0.0,
+    100.0,
+    "opening",
+    0.03,
+    7186,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    5,
+    "3...c5",
+    "Gukesh D",
+    "black",
+    8,
+    0.19,
+    99.2,
+    "opening",
+    0.005,
+    6590,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    6,
+    "4.O-O",
+    "Sindarov, Javokhir",
+    "white",
+    16,
+    0.0,
+    100.0,
+    "opening",
+    0.025,
+    7175,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    7,
+    "4...g6",
+    "Gukesh D",
+    "black",
+    5,
+    0.0,
+    100.0,
+    "opening",
+    0.009,
+    6582,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    8,
+    "5.d3",
+    "Sindarov, Javokhir",
+    "white",
+    75,
+    2.02,
+    91.3,
+    "opening",
+    0.016,
+    7159,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    9,
+    "5...Bg7",
+    "Gukesh D",
+    "black",
+    13,
+    0.0,
+    100.0,
+    "opening",
+    0.13,
+    6577,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    10,
+    "6.Nbd2",
+    "Sindarov, Javokhir",
+    "white",
+    38,
+    0.83,
+    96.3,
+    "opening",
+    0.012,
+    7084,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    11,
+    "6...O-O",
+    "Gukesh D",
+    "black",
+    38,
+    0.0,
+    100.0,
+    "opening",
+    0.0,
+    6564,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    12,
+    "7.e4",
+    "Sindarov, Javokhir",
+    "white",
+    11,
+    0.0,
+    100.0,
+    "opening",
+    0.002,
+    7046,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    13,
+    "7...Nc6",
+    "Gukesh D",
+    "black",
+    8,
+    0.0,
+    100.0,
+    "opening",
+    0.023,
+    6526,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    14,
+    "8.c3",
+    "Sindarov, Javokhir",
+    "white",
+    7,
+    0.09,
+    99.6,
+    "opening",
+    0.002,
+    7035,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    15,
+    "8...dxe4",
+    "Gukesh D",
+    "black",
+    76,
+    1.75,
+    92.4,
+    "opening",
+    0.012,
+    6518,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    16,
+    "9.dxe4",
+    "Sindarov, Javokhir",
+    "white",
+    7,
+    0.83,
+    96.3,
+    "opening",
+    0.094,
+    7028,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    17,
+    "9...Qc7",
+    "Gukesh D",
+    "black",
+    12,
+    2.12,
+    90.9,
+    "opening",
+    0.035,
+    6442,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    18,
+    "10.Qe2",
+    "Sindarov, Javokhir",
+    "white",
+    73,
+    2.67,
+    88.7,
+    "opening",
+    0.055,
+    7021,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    19,
+    "10...Rd8",
+    "Gukesh D",
+    "black",
+    1540,
+    3.77,
+    84.4,
+    "opening",
+    0.048,
+    6430,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    20,
+    "11.Nc4",
+    "Sindarov, Javokhir",
+    "white",
+    1535,
+    0.0,
+    100.0,
+    "opening",
+    0.071,
+    6948,
+    true,
+    null
+   ],
+   [
+    "game-05",
+    21,
+    "11...b5",
+    "Gukesh D",
+    "black",
+    182,
+    4.02,
+    83.4,
+    "middlegame",
+    0.023,
+    4890,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    22,
+    "12.Bf4",
+    "Sindarov, Javokhir",
+    "white",
+    262,
+    0.0,
+    100.0,
+    "middlegame",
+    0.651,
+    5413,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    23,
+    "12...Qb7",
+    "Gukesh D",
+    "black",
+    42,
+    0.0,
+    100.0,
+    "middlegame",
+    0.746,
+    4708,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    24,
+    "13.e5",
+    "Sindarov, Javokhir",
+    "white",
+    250,
+    1.92,
+    91.7,
+    "middlegame",
+    0.416,
+    5151,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    25,
+    "13...Nd5",
+    "Gukesh D",
+    "black",
+    1965,
+    3.45,
+    85.6,
+    "middlegame",
+    0.32,
+    4666,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    26,
+    "14.Ne3",
+    "Sindarov, Javokhir",
+    "white",
+    69,
+    0.0,
+    100.0,
+    "middlegame",
+    0.754,
+    4901,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    27,
+    "14...Be6",
+    "Gukesh D",
+    "black",
+    180,
+    0.0,
+    100.0,
+    "middlegame",
+    0.388,
+    2701,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    28,
+    "15.Rfd1",
+    "Sindarov, Javokhir",
+    "white",
+    769,
+    3.45,
+    85.6,
+    "middlegame",
+    0.473,
+    4832,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    29,
+    "15...Nxf4",
+    "Gukesh D",
+    "black",
+    449,
+    0.0,
+    100.0,
+    "middlegame",
+    0.38,
+    2521,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    30,
+    "16.gxf4",
+    "Sindarov, Javokhir",
+    "white",
+    30,
+    0.0,
+    100.0,
+    "middlegame",
+    0.175,
+    4063,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    31,
+    "16...Bh6",
+    "Gukesh D",
+    "black",
+    9,
+    0.0,
+    100.0,
+    "middlegame",
+    0.416,
+    2072,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    32,
+    "17.Ng5",
+    "Sindarov, Javokhir",
+    "white",
+    1271,
+    0.0,
+    100.0,
+    "middlegame",
+    0.153,
+    4033,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    33,
+    "17...Bxg5",
+    "Gukesh D",
+    "black",
+    6,
+    0.0,
+    100.0,
+    "middlegame",
+    0.112,
+    2063,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    34,
+    "18.fxg5",
+    "Sindarov, Javokhir",
+    "white",
+    3,
+    0.0,
+    100.0,
+    "middlegame",
+    0.162,
+    2762,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    35,
+    "18...Qb6",
+    "Gukesh D",
+    "black",
+    17,
+    0.0,
+    100.0,
+    "middlegame",
+    0.016,
+    2057,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    36,
+    "19.h4",
+    "Sindarov, Javokhir",
+    "white",
+    280,
+    0.0,
+    100.0,
+    "middlegame",
+    0.0,
+    2759,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    37,
+    "19...c4",
+    "Gukesh D",
+    "black",
+    238,
+    0.0,
+    100.0,
+    "middlegame",
+    0.021,
+    2040,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    38,
+    "20.Nd5",
+    "Sindarov, Javokhir",
+    "white",
+    177,
+    1.19,
+    94.8,
+    "middlegame",
+    0.039,
+    2479,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    39,
+    "20...Bxd5",
+    "Gukesh D",
+    "black",
+    353,
+    0.0,
+    100.0,
+    "middlegame",
+    0.171,
+    1802,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    40,
+    "21.Bxd5",
+    "Sindarov, Javokhir",
+    "white",
+    26,
+    0.0,
+    100.0,
+    "middlegame",
+    0.097,
+    2302,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    41,
+    "21...e6",
+    "Gukesh D",
+    "black",
+    5,
+    0.0,
+    100.0,
+    "middlegame",
+    0.852,
+    1449,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    42,
+    "22.Bg2",
+    "Sindarov, Javokhir",
+    "white",
+    328,
+    0.0,
+    100.0,
+    "middlegame",
+    0.0,
+    2276,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    43,
+    "22...Qc5",
+    "Gukesh D",
+    "black",
+    406,
+    0.83,
+    96.3,
+    "middlegame",
+    0.005,
+    1444,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    44,
+    "23.h5",
+    "Sindarov, Javokhir",
+    "white",
+    118,
+    0.83,
+    96.3,
+    "middlegame",
+    0.021,
+    1948,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    45,
+    "23...Rac8",
+    "Gukesh D",
+    "black",
+    205,
+    0.0,
+    100.0,
+    "middlegame",
+    0.389,
+    1038,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    46,
+    "24.Bxc6",
+    "Sindarov, Javokhir",
+    "white",
+    13,
+    0.0,
+    100.0,
+    "middlegame",
+    0.171,
+    1830,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    47,
+    "24...Qxc6",
+    "Gukesh D",
+    "black",
+    1,
+    0.0,
+    100.0,
+    "middlegame",
+    0.115,
+    833,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    48,
+    "25.h6",
+    "Sindarov, Javokhir",
+    "white",
+    10,
+    0.0,
+    100.0,
+    "endgame",
+    0.125,
+    1817,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    49,
+    "25...Kf8",
+    "Gukesh D",
+    "black",
+    35,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    832,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    50,
+    "26.Kh2",
+    "Sindarov, Javokhir",
+    "white",
+    185,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    1807,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    51,
+    "26...Ke8",
+    "Gukesh D",
+    "black",
+    18,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    797,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    52,
+    "27.Qe3",
+    "Sindarov, Javokhir",
+    "white",
+    112,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    1622,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    53,
+    "27...a6",
+    "Gukesh D",
+    "black",
+    73,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    779,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    54,
+    "28.Kg3",
+    "Sindarov, Javokhir",
+    "white",
+    96,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    1510,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    55,
+    "28...Rd5",
+    "Gukesh D",
+    "black",
+    13,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    706,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    56,
+    "29.Rxd5",
+    "Sindarov, Javokhir",
+    "white",
+    84,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    1414,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    57,
+    "29...Qxd5",
+    "Gukesh D",
+    "black",
+    5,
+    0.0,
+    100.0,
+    "endgame",
+    0.176,
+    693,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    58,
+    "30.a4",
+    "Sindarov, Javokhir",
+    "white",
+    24,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    1330,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    59,
+    "30...Rd8",
+    "Gukesh D",
+    "black",
+    56,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    688,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    60,
+    "31.f3",
+    "Sindarov, Javokhir",
+    "white",
+    18,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    1306,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    61,
+    "31...Qd2",
+    "Gukesh D",
+    "black",
+    155,
+    26.73,
+    29.1,
+    "endgame",
+    0.0,
+    632,
+    false,
+    "blunder"
+   ],
+   [
+    "game-05",
+    62,
+    "32.Qxd2",
+    "Sindarov, Javokhir",
+    "white",
+    97,
+    0.0,
+    100.0,
+    "endgame",
+    0.25,
+    1288,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    63,
+    "32...Rxd2",
+    "Gukesh D",
+    "black",
+    1,
+    0.0,
+    100.0,
+    "endgame",
+    0.25,
+    477,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    64,
+    "33.axb5",
+    "Sindarov, Javokhir",
+    "white",
+    35,
+    0.0,
+    100.0,
+    "endgame",
+    1.0,
+    1191,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    65,
+    "33...axb5",
+    "Gukesh D",
+    "black",
+    1,
+    0.0,
+    100.0,
+    "endgame",
+    0.18,
+    476,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    66,
+    "34.Ra8+",
+    "Sindarov, Javokhir",
+    "white",
+    6,
+    0.0,
+    100.0,
+    "endgame",
+    1.0,
+    1156,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    67,
+    "34...Ke7",
+    "Gukesh D",
+    "black",
+    236,
+    2.07,
+    91.1,
+    "endgame",
+    0.006,
+    475,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    68,
+    "35.Rh8",
+    "Sindarov, Javokhir",
+    "white",
+    38,
+    0.0,
+    100.0,
+    "endgame",
+    0.639,
+    1150,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    69,
+    "35...Rd8",
+    "Gukesh D",
+    "black",
+    82,
+    2.44,
+    89.6,
+    "endgame",
+    0.006,
+    239,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    70,
+    "36.Rxh7",
+    "Sindarov, Javokhir",
+    "white",
+    10,
+    0.0,
+    100.0,
+    "endgame",
+    1.0,
+    1112,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    71,
+    "36...Rb8",
+    "Gukesh D",
+    "black",
+    32,
+    1.71,
+    92.6,
+    "endgame",
+    0.032,
+    157,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    72,
+    "37.f4",
+    "Sindarov, Javokhir",
+    "white",
+    52,
+    5.8,
+    77.0,
+    "endgame",
+    0.003,
+    1102,
+    false,
+    "inaccuracy"
+   ],
+   [
+    "game-05",
+    73,
+    "37...Rd8",
+    "Gukesh D",
+    "black",
+    74,
+    0.0,
+    100.0,
+    "endgame",
+    0.3,
+    125,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    74,
+    "38.Rg7",
+    "Sindarov, Javokhir",
+    "white",
+    290,
+    0.02,
+    99.9,
+    "endgame",
+    0.0,
+    1050,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    75,
+    "38...Kf8",
+    "Gukesh D",
+    "black",
+    0,
+    0.15,
+    99.3,
+    "endgame",
+    0.255,
+    51,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    76,
+    "39.f5",
+    "Sindarov, Javokhir",
+    "white",
+    6,
+    0.0,
+    100.0,
+    "endgame",
+    0.375,
+    760,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    77,
+    "39...gxf5",
+    "Gukesh D",
+    "black",
+    20,
+    0.0,
+    100.0,
+    "endgame",
+    0.035,
+    51,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    78,
+    "40.g6",
+    "Sindarov, Javokhir",
+    "white",
+    203,
+    0.0,
+    100.0,
+    "endgame",
+    0.125,
+    754,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    79,
+    "40...fxg6",
+    "Gukesh D",
+    "black",
+    null,
+    0.0,
+    100.0,
+    "endgame",
+    0.094,
+    31,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    80,
+    "41.Rxg6",
+    "Sindarov, Javokhir",
+    "white",
+    501,
+    0.0,
+    100.0,
+    "endgame",
+    0.072,
+    2351,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    81,
+    "41...Kf7",
+    "Gukesh D",
+    "black",
+    454,
+    1.06,
+    95.3,
+    "endgame",
+    0.025,
+    1854,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    82,
+    "42.Rf6+",
+    "Sindarov, Javokhir",
+    "white",
+    65,
+    0.0,
+    100.0,
+    "endgame",
+    0.42,
+    1880,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    83,
+    "42...Kg8",
+    "Gukesh D",
+    "black",
+    48,
+    0.0,
+    100.0,
+    "endgame",
+    0.007,
+    1430,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    84,
+    "43.Rxe6",
+    "Sindarov, Javokhir",
+    "white",
+    40,
+    0.0,
+    100.0,
+    "endgame",
+    0.375,
+    1845,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    85,
+    "43...Rd2",
+    "Gukesh D",
+    "black",
+    48,
+    0.0,
+    100.0,
+    "endgame",
+    0.024,
+    1412,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    86,
+    "44.Re7",
+    "Sindarov, Javokhir",
+    "white",
+    41,
+    0.19,
+    99.2,
+    "endgame",
+    0.005,
+    1835,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    87,
+    "44...Rxb2",
+    "Gukesh D",
+    "black",
+    12,
+    3.01,
+    87.3,
+    "endgame",
+    0.075,
+    1394,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    88,
+    "45.e6",
+    "Sindarov, Javokhir",
+    "white",
+    54,
+    0.0,
+    100.0,
+    "endgame",
+    0.404,
+    1824,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    89,
+    "45...Re2",
+    "Gukesh D",
+    "black",
+    57,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    1412,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    90,
+    "46.Rg7+",
+    "Sindarov, Javokhir",
+    "white",
+    37,
+    0.0,
+    100.0,
+    "endgame",
+    0.293,
+    1800,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    91,
+    "46...Kh8",
+    "Gukesh D",
+    "black",
+    6,
+    0.0,
+    100.0,
+    "endgame",
+    0.0,
+    1385,
+    false,
+    null
+   ],
+   [
+    "game-05",
+    92,
+    "47.e7",
+    "Sindarov, Javokhir",
+    "white",
+    7,
+    0.0,
+    100.0,
+    "endgame",
+    1.0,
+    1793,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    0,
+    "1.e4",
+    "Gukesh D",
+    "white",
+    5,
+    0.0,
+    100.0,
+    "opening",
+    0.011,
+    7200,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    1,
+    "1...c5",
+    "Sindarov, Javokhir",
+    "black",
+    6,
+    3.21,
+    86.6,
+    "opening",
+    0.011,
+    7200,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    2,
+    "2.Nf3",
+    "Gukesh D",
+    "white",
+    13,
+    0.0,
+    100.0,
+    "opening",
+    0.018,
+    7195,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    3,
+    "2...g6",
+    "Sindarov, Javokhir",
+    "black",
+    6,
+    1.45,
+    93.7,
+    "opening",
+    0.0,
+    7194,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    4,
+    "3.d4",
+    "Gukesh D",
+    "white",
+    124,
+    0.0,
+    100.0,
+    "opening",
+    0.016,
+    7182,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    5,
+    "3...cxd4",
+    "Sindarov, Javokhir",
+    "black",
+    9,
+    0.0,
+    100.0,
+    "opening",
+    0.117,
+    7188,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    6,
+    "4.Qxd4",
+    "Gukesh D",
+    "white",
+    7,
+    1.09,
+    95.2,
+    "opening",
+    0.008,
+    7058,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    7,
+    "4...Nf6",
+    "Sindarov, Javokhir",
+    "black",
+    14,
+    0.0,
+    100.0,
+    "opening",
+    0.744,
+    7179,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    8,
+    "5.e5",
+    "Gukesh D",
+    "white",
+    7,
+    0.45,
+    98.0,
+    "opening",
+    0.002,
+    7051,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    9,
+    "5...Nc6",
+    "Sindarov, Javokhir",
+    "black",
+    9,
+    0.0,
+    100.0,
+    "opening",
+    0.8,
+    7165,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    10,
+    "6.Qa4",
+    "Gukesh D",
+    "white",
+    6,
+    0.0,
+    100.0,
+    "opening",
+    0.33,
+    7044,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    11,
+    "6...Nd5",
+    "Sindarov, Javokhir",
+    "black",
+    17,
+    0.0,
+    100.0,
+    "opening",
+    0.778,
+    7156,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    12,
+    "7.Bd2",
+    "Gukesh D",
+    "white",
+    8,
+    2.67,
+    88.7,
+    "opening",
+    0.023,
+    7038,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    13,
+    "7...Bg7",
+    "Sindarov, Javokhir",
+    "black",
+    14,
+    0.0,
+    100.0,
+    "opening",
+    0.398,
+    7139,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    14,
+    "8.Nc3",
+    "Gukesh D",
+    "white",
+    20,
+    0.0,
+    100.0,
+    "opening",
+    0.631,
+    7030,
+    true,
+    null
+   ],
+   [
+    "game-06",
+    15,
+    "8...Nb6",
+    "Sindarov, Javokhir",
+    "black",
+    26,
+    0.0,
+    100.0,
+    "middlegame",
+    0.46,
+    7125,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    16,
+    "9.Qf4",
+    "Gukesh D",
+    "white",
+    43,
+    0.0,
+    100.0,
+    "middlegame",
+    0.444,
+    7010,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    17,
+    "9...O-O",
+    "Sindarov, Javokhir",
+    "black",
+    7,
+    0.0,
+    100.0,
+    "middlegame",
+    0.127,
+    7099,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    18,
+    "10.O-O-O",
+    "Gukesh D",
+    "white",
+    22,
+    0.55,
+    97.6,
+    "middlegame",
+    0.266,
+    6967,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    19,
+    "10...f6",
+    "Sindarov, Javokhir",
+    "black",
+    10,
+    0.0,
+    100.0,
+    "middlegame",
+    0.25,
+    7092,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    20,
+    "11.exf6",
+    "Gukesh D",
+    "white",
+    1471,
+    0.0,
+    100.0,
+    "middlegame",
+    0.036,
+    6945,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    21,
+    "11...Rxf6",
+    "Sindarov, Javokhir",
+    "black",
+    36,
+    0.0,
+    100.0,
+    "middlegame",
+    0.108,
+    7082,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    22,
+    "12.Qg3",
+    "Gukesh D",
+    "white",
+    272,
+    1.1,
+    95.2,
+    "middlegame",
+    0.403,
+    5474,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    23,
+    "12...d5",
+    "Sindarov, Javokhir",
+    "black",
+    1066,
+    0.0,
+    100.0,
+    "middlegame",
+    0.647,
+    7046,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    24,
+    "13.Be3",
+    "Gukesh D",
+    "white",
+    311,
+    0.0,
+    100.0,
+    "middlegame",
+    0.139,
+    5202,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    25,
+    "13...Rxf3",
+    "Sindarov, Javokhir",
+    "black",
+    790,
+    0.0,
+    100.0,
+    "middlegame",
+    0.141,
+    5980,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    26,
+    "14.Qxf3",
+    "Gukesh D",
+    "white",
+    1300,
+    1.29,
+    94.4,
+    "middlegame",
+    0.101,
+    4891,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    27,
+    "14...d4",
+    "Sindarov, Javokhir",
+    "black",
+    15,
+    0.0,
+    100.0,
+    "middlegame",
+    0.952,
+    5190,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    28,
+    "15.Ne4",
+    "Gukesh D",
+    "white",
+    983,
+    3.76,
+    84.4,
+    "middlegame",
+    0.262,
+    3591,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    29,
+    "15...Be6",
+    "Sindarov, Javokhir",
+    "black",
+    903,
+    0.0,
+    100.0,
+    "middlegame",
+    0.624,
+    5175,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    30,
+    "16.Bf4",
+    "Gukesh D",
+    "white",
+    303,
+    0.0,
+    100.0,
+    "middlegame",
+    0.395,
+    2608,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    31,
+    "16...Bd5",
+    "Sindarov, Javokhir",
+    "black",
+    1338,
+    4.95,
+    80.0,
+    "middlegame",
+    0.125,
+    4272,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    32,
+    "17.a3",
+    "Gukesh D",
+    "white",
+    82,
+    0.0,
+    100.0,
+    "middlegame",
+    0.405,
+    2305,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    33,
+    "17...Qd7",
+    "Sindarov, Javokhir",
+    "black",
+    130,
+    0.0,
+    100.0,
+    "middlegame",
+    0.471,
+    2934,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    34,
+    "18.Nc5",
+    "Gukesh D",
+    "white",
+    128,
+    0.0,
+    100.0,
+    "middlegame",
+    0.767,
+    2223,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    35,
+    "18...Qc8",
+    "Sindarov, Javokhir",
+    "black",
+    250,
+    0.0,
+    100.0,
+    "middlegame",
+    0.125,
+    2804,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    36,
+    "19.Ne4",
+    "Gukesh D",
+    "white",
+    436,
+    0.0,
+    100.0,
+    "middlegame",
+    0.789,
+    2095,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    37,
+    "19...Na5",
+    "Sindarov, Javokhir",
+    "black",
+    513,
+    0.0,
+    100.0,
+    "middlegame",
+    0.0,
+    2554,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    38,
+    "20.Bd3",
+    "Gukesh D",
+    "white",
+    254,
+    0.0,
+    100.0,
+    "middlegame",
+    0.474,
+    1659,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    39,
+    "20...Qc6",
+    "Sindarov, Javokhir",
+    "black",
+    22,
+    0.0,
+    100.0,
+    "middlegame",
+    0.375,
+    2041,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    40,
+    "21.Qe2",
+    "Gukesh D",
+    "white",
+    49,
+    16.32,
+    47.5,
+    "middlegame",
+    0.651,
+    1405,
+    false,
+    "blunder"
+   ],
+   [
+    "game-06",
+    41,
+    "21...Nac4",
+    "Sindarov, Javokhir",
+    "black",
+    83,
+    11.64,
+    59.0,
+    "middlegame",
+    0.818,
+    2019,
+    false,
+    "mistake"
+   ],
+   [
+    "game-06",
+    42,
+    "22.Rde1",
+    "Gukesh D",
+    "white",
+    199,
+    3.53,
+    85.3,
+    "middlegame",
+    0.302,
+    1356,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    43,
+    "22...Rc8",
+    "Sindarov, Javokhir",
+    "black",
+    267,
+    0.0,
+    100.0,
+    "middlegame",
+    0.291,
+    1936,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    44,
+    "23.Qg4",
+    "Gukesh D",
+    "white",
+    613,
+    33.09,
+    21.3,
+    "middlegame",
+    0.654,
+    1157,
+    false,
+    "blunder"
+   ],
+   [
+    "game-06",
+    45,
+    "23...Na4",
+    "Sindarov, Javokhir",
+    "black",
+    88,
+    0.0,
+    100.0,
+    "middlegame",
+    1.0,
+    1669,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    46,
+    "24.Re2",
+    "Gukesh D",
+    "white",
+    138,
+    0.84,
+    96.3,
+    "middlegame",
+    0.003,
+    544,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    47,
+    "24...Naxb2",
+    "Sindarov, Javokhir",
+    "black",
+    57,
+    0.0,
+    100.0,
+    "middlegame",
+    0.314,
+    1581,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    48,
+    "25.Bxc4",
+    "Gukesh D",
+    "white",
+    10,
+    2.62,
+    88.9,
+    "middlegame",
+    0.033,
+    406,
+    false,
+    null
+   ],
+   [
+    "game-06",
+    49,
+    "25...Qxc4",
+    "Sindarov, Javokhir",
+    "black",
+    86,
+    0.0,
+    100.0,
+    "middlegame",
+    0.075,
+    1524,
+    false,
+    null
    ]
   ]
  },
@@ -5135,7 +9387,10 @@
   "games": [
    "game-01",
    "game-02",
-   "game-03"
+   "game-03",
+   "game-04",
+   "game-05",
+   "game-06"
   ],
   "segments": [
    {
@@ -5145,59 +9400,13 @@
       "san": "e4",
       "label": "1.e4",
       "master_games": 1368125
-     },
-     {
-      "ply": 1,
-      "san": "e5",
-      "label": "1...e5",
-      "master_games": 332635
-     },
-     {
-      "ply": 2,
-      "san": "Nf3",
-      "label": "2.Nf3",
-      "master_games": 307179
-     },
-     {
-      "ply": 3,
-      "san": "Nc6",
-      "label": "2...Nc6",
-      "master_games": 263422
-     },
-     {
-      "ply": 4,
-      "san": "Bb5",
-      "label": "3.Bb5",
-      "master_games": 172655
-     },
-     {
-      "ply": 5,
-      "san": "Nf6",
-      "label": "3...Nf6",
-      "master_games": 35188
-     },
-     {
-      "ply": 6,
-      "san": "O-O",
-      "label": "4.O-O",
-      "master_games": 20416
-     },
-     {
-      "ply": 7,
-      "san": "Nxe4",
-      "label": "4...Nxe4",
-      "master_games": 18727
-     },
-     {
-      "ply": 8,
-      "san": "d4",
-      "label": "5.d4",
-      "master_games": 12238
      }
     ],
     "games": [
      "game-01",
-     "game-03"
+     "game-03",
+     "game-04",
+     "game-06"
     ],
     "novelties": [],
     "ends": [],
@@ -5205,246 +9414,489 @@
      {
       "moves": [
        {
-        "ply": 9,
-        "san": "Nd6",
-        "label": "5...Nd6",
-        "master_games": 11401
+        "ply": 1,
+        "san": "e5",
+        "label": "1...e5",
+        "master_games": 332635
        },
        {
-        "ply": 10,
-        "san": "Bxc6",
-        "label": "6.Bxc6",
-        "master_games": 9529
-       },
-       {
-        "ply": 11,
-        "san": "dxc6",
-        "label": "6...dxc6",
-        "master_games": 9509
-       },
-       {
-        "ply": 12,
-        "san": "dxe5",
-        "label": "7.dxe5",
-        "master_games": 9485
-       },
-       {
-        "ply": 13,
-        "san": "Nf5",
-        "label": "7...Nf5",
-        "master_games": 9308
-       },
-       {
-        "ply": 14,
-        "san": "Qxd8+",
-        "label": "8.Qxd8+",
-        "master_games": 9182
-       },
-       {
-        "ply": 15,
-        "san": "Kxd8",
-        "label": "8...Kxd8",
-        "master_games": 9178
-       },
-       {
-        "ply": 16,
-        "san": "Rd1+",
-        "label": "9.Rd1+",
-        "master_games": 1097
-       },
-       {
-        "ply": 17,
-        "san": "Ke8",
-        "label": "9...Ke8",
-        "master_games": 1096
-       },
-       {
-        "ply": 18,
-        "san": "Nc3",
-        "label": "10.Nc3",
-        "master_games": 947
-       },
-       {
-        "ply": 19,
-        "san": "Ne7",
-        "label": "10...Ne7",
-        "master_games": 562
-       },
-       {
-        "ply": 20,
-        "san": "h3",
-        "label": "11.h3",
-        "master_games": 449
-       },
-       {
-        "ply": 21,
-        "san": "Ng6",
-        "label": "11...Ng6",
-        "master_games": 427
-       },
-       {
-        "ply": 22,
-        "san": "Be3",
-        "label": "12.Be3",
-        "master_games": 106
-       },
-       {
-        "ply": 23,
-        "san": "Be7",
-        "label": "12...Be7",
-        "master_games": 49
-       },
-       {
-        "ply": 24,
-        "san": "Ne4",
-        "label": "13.Ne4",
-        "master_games": 2
-       },
-       {
-        "ply": 25,
-        "san": "Bd7",
-        "label": "13...Bd7",
-        "master_games": null
+        "ply": 2,
+        "san": "Nf3",
+        "label": "2.Nf3",
+        "master_games": 307179
        }
       ],
       "games": [
-       "game-01"
+       "game-01",
+       "game-03",
+       "game-04"
       ],
-      "novelties": [
-       {
-        "game_id": "game-01",
-        "round": "1.1",
-        "side": "black",
-        "player": "Gukesh D",
-        "result": "1/2-1/2",
-        "ply": 25
-       }
-      ],
+      "novelties": [],
       "ends": [],
-      "children": []
+      "children": [
+       {
+        "moves": [
+         {
+          "ply": 3,
+          "san": "Nc6",
+          "label": "2...Nc6",
+          "master_games": 263422
+         },
+         {
+          "ply": 4,
+          "san": "Bb5",
+          "label": "3.Bb5",
+          "master_games": 172655
+         },
+         {
+          "ply": 5,
+          "san": "Nf6",
+          "label": "3...Nf6",
+          "master_games": 35188
+         },
+         {
+          "ply": 6,
+          "san": "O-O",
+          "label": "4.O-O",
+          "master_games": 20416
+         },
+         {
+          "ply": 7,
+          "san": "Nxe4",
+          "label": "4...Nxe4",
+          "master_games": 18727
+         },
+         {
+          "ply": 8,
+          "san": "d4",
+          "label": "5.d4",
+          "master_games": 12238
+         }
+        ],
+        "games": [
+         "game-01",
+         "game-03"
+        ],
+        "novelties": [],
+        "ends": [],
+        "children": [
+         {
+          "moves": [
+           {
+            "ply": 9,
+            "san": "Nd6",
+            "label": "5...Nd6",
+            "master_games": 11401
+           },
+           {
+            "ply": 10,
+            "san": "Bxc6",
+            "label": "6.Bxc6",
+            "master_games": 9529
+           },
+           {
+            "ply": 11,
+            "san": "dxc6",
+            "label": "6...dxc6",
+            "master_games": 9509
+           },
+           {
+            "ply": 12,
+            "san": "dxe5",
+            "label": "7.dxe5",
+            "master_games": 9485
+           },
+           {
+            "ply": 13,
+            "san": "Nf5",
+            "label": "7...Nf5",
+            "master_games": 9308
+           },
+           {
+            "ply": 14,
+            "san": "Qxd8+",
+            "label": "8.Qxd8+",
+            "master_games": 9182
+           },
+           {
+            "ply": 15,
+            "san": "Kxd8",
+            "label": "8...Kxd8",
+            "master_games": 9178
+           },
+           {
+            "ply": 16,
+            "san": "Rd1+",
+            "label": "9.Rd1+",
+            "master_games": 1097
+           },
+           {
+            "ply": 17,
+            "san": "Ke8",
+            "label": "9...Ke8",
+            "master_games": 1096
+           },
+           {
+            "ply": 18,
+            "san": "Nc3",
+            "label": "10.Nc3",
+            "master_games": 947
+           },
+           {
+            "ply": 19,
+            "san": "Ne7",
+            "label": "10...Ne7",
+            "master_games": 562
+           },
+           {
+            "ply": 20,
+            "san": "h3",
+            "label": "11.h3",
+            "master_games": 449
+           },
+           {
+            "ply": 21,
+            "san": "Ng6",
+            "label": "11...Ng6",
+            "master_games": 427
+           },
+           {
+            "ply": 22,
+            "san": "Be3",
+            "label": "12.Be3",
+            "master_games": 106
+           },
+           {
+            "ply": 23,
+            "san": "Be7",
+            "label": "12...Be7",
+            "master_games": 49
+           },
+           {
+            "ply": 24,
+            "san": "Ne4",
+            "label": "13.Ne4",
+            "master_games": 2
+           },
+           {
+            "ply": 25,
+            "san": "Bd7",
+            "label": "13...Bd7",
+            "master_games": null
+           }
+          ],
+          "games": [
+           "game-01"
+          ],
+          "novelties": [
+           {
+            "game_id": "game-01",
+            "round": "1.1",
+            "side": "black",
+            "player": "Gukesh D",
+            "result": "1/2-1/2",
+            "ply": 25
+           }
+          ],
+          "ends": [],
+          "children": []
+         },
+         {
+          "moves": [
+           {
+            "ply": 9,
+            "san": "Be7",
+            "label": "5...Be7",
+            "master_games": 594
+           },
+           {
+            "ply": 10,
+            "san": "Qe2",
+            "label": "6.Qe2",
+            "master_games": 416
+           },
+           {
+            "ply": 11,
+            "san": "Nd6",
+            "label": "6...Nd6",
+            "master_games": 395
+           },
+           {
+            "ply": 12,
+            "san": "Bxc6",
+            "label": "7.Bxc6",
+            "master_games": 395
+           },
+           {
+            "ply": 13,
+            "san": "bxc6",
+            "label": "7...bxc6",
+            "master_games": 378
+           },
+           {
+            "ply": 14,
+            "san": "dxe5",
+            "label": "8.dxe5",
+            "master_games": 377
+           },
+           {
+            "ply": 15,
+            "san": "Nf5",
+            "label": "8...Nf5",
+            "master_games": 80
+           },
+           {
+            "ply": 16,
+            "san": "Qe4",
+            "label": "9.Qe4",
+            "master_games": 56
+           },
+           {
+            "ply": 17,
+            "san": "g6",
+            "label": "9...g6",
+            "master_games": 53
+           },
+           {
+            "ply": 18,
+            "san": "Nd4",
+            "label": "10.Nd4",
+            "master_games": 27
+           },
+           {
+            "ply": 19,
+            "san": "Nxd4",
+            "label": "10...Nxd4",
+            "master_games": 25
+           },
+           {
+            "ply": 20,
+            "san": "Qxd4",
+            "label": "11.Qxd4",
+            "master_games": 25
+           },
+           {
+            "ply": 21,
+            "san": "d5",
+            "label": "11...d5",
+            "master_games": 10
+           },
+           {
+            "ply": 22,
+            "san": "Nc3",
+            "label": "12.Nc3",
+            "master_games": 3
+           },
+           {
+            "ply": 23,
+            "san": "Be6",
+            "label": "12...Be6",
+            "master_games": 1
+           },
+           {
+            "ply": 24,
+            "san": "Na4",
+            "label": "13.Na4",
+            "master_games": 1
+           },
+           {
+            "ply": 25,
+            "san": "Qb8",
+            "label": "13...Qb8",
+            "master_games": 1
+           },
+           {
+            "ply": 26,
+            "san": "a3",
+            "label": "14.a3",
+            "master_games": null
+           }
+          ],
+          "games": [
+           "game-03"
+          ],
+          "novelties": [
+           {
+            "game_id": "game-03",
+            "round": "3.1",
+            "side": "white",
+            "player": "Sindarov, Javokhir",
+            "result": "1/2-1/2",
+            "ply": 26
+           }
+          ],
+          "ends": [],
+          "children": []
+         }
+        ]
+       },
+       {
+        "moves": [
+         {
+          "ply": 3,
+          "san": "Nf6",
+          "label": "2...Nf6",
+          "master_games": 36196
+         },
+         {
+          "ply": 4,
+          "san": "d4",
+          "label": "3.d4",
+          "master_games": 6743
+         },
+         {
+          "ply": 5,
+          "san": "Nxe4",
+          "label": "3...Nxe4",
+          "master_games": 6263
+         },
+         {
+          "ply": 6,
+          "san": "dxe5",
+          "label": "4.dxe5",
+          "master_games": 683
+         },
+         {
+          "ply": 7,
+          "san": "d5",
+          "label": "4...d5",
+          "master_games": 582
+         },
+         {
+          "ply": 8,
+          "san": "Be2",
+          "label": "5.Be2",
+          "master_games": 1
+         },
+         {
+          "ply": 9,
+          "san": "Nc6",
+          "label": "5...Nc6",
+          "master_games": null
+         }
+        ],
+        "games": [
+         "game-04"
+        ],
+        "novelties": [
+         {
+          "game_id": "game-04",
+          "round": "4.1",
+          "side": "black",
+          "player": "Sindarov, Javokhir",
+          "result": "1/2-1/2",
+          "ply": 9
+         }
+        ],
+        "ends": [],
+        "children": []
+       }
+      ]
      },
      {
       "moves": [
        {
+        "ply": 1,
+        "san": "c5",
+        "label": "1...c5",
+        "master_games": 627286
+       },
+       {
+        "ply": 2,
+        "san": "Nf3",
+        "label": "2.Nf3",
+        "master_games": 519537
+       },
+       {
+        "ply": 3,
+        "san": "g6",
+        "label": "2...g6",
+        "master_games": 10893
+       },
+       {
+        "ply": 4,
+        "san": "d4",
+        "label": "3.d4",
+        "master_games": 7455
+       },
+       {
+        "ply": 5,
+        "san": "cxd4",
+        "label": "3...cxd4",
+        "master_games": 5447
+       },
+       {
+        "ply": 6,
+        "san": "Qxd4",
+        "label": "4.Qxd4",
+        "master_games": 1243
+       },
+       {
+        "ply": 7,
+        "san": "Nf6",
+        "label": "4...Nf6",
+        "master_games": 1237
+       },
+       {
+        "ply": 8,
+        "san": "e5",
+        "label": "5.e5",
+        "master_games": 502
+       },
+       {
         "ply": 9,
-        "san": "Be7",
-        "label": "5...Be7",
-        "master_games": 594
+        "san": "Nc6",
+        "label": "5...Nc6",
+        "master_games": 501
        },
        {
         "ply": 10,
-        "san": "Qe2",
-        "label": "6.Qe2",
-        "master_games": 416
+        "san": "Qa4",
+        "label": "6.Qa4",
+        "master_games": 446
        },
        {
         "ply": 11,
-        "san": "Nd6",
-        "label": "6...Nd6",
-        "master_games": 395
+        "san": "Nd5",
+        "label": "6...Nd5",
+        "master_games": 441
        },
        {
         "ply": 12,
-        "san": "Bxc6",
-        "label": "7.Bxc6",
-        "master_games": 395
+        "san": "Bd2",
+        "label": "7.Bd2",
+        "master_games": 2
        },
        {
         "ply": 13,
-        "san": "bxc6",
-        "label": "7...bxc6",
-        "master_games": 378
+        "san": "Bg7",
+        "label": "7...Bg7",
+        "master_games": 1
        },
        {
         "ply": 14,
-        "san": "dxe5",
-        "label": "8.dxe5",
-        "master_games": 377
+        "san": "Nc3",
+        "label": "8.Nc3",
+        "master_games": 1
        },
        {
         "ply": 15,
-        "san": "Nf5",
-        "label": "8...Nf5",
-        "master_games": 80
-       },
-       {
-        "ply": 16,
-        "san": "Qe4",
-        "label": "9.Qe4",
-        "master_games": 56
-       },
-       {
-        "ply": 17,
-        "san": "g6",
-        "label": "9...g6",
-        "master_games": 53
-       },
-       {
-        "ply": 18,
-        "san": "Nd4",
-        "label": "10.Nd4",
-        "master_games": 27
-       },
-       {
-        "ply": 19,
-        "san": "Nxd4",
-        "label": "10...Nxd4",
-        "master_games": 25
-       },
-       {
-        "ply": 20,
-        "san": "Qxd4",
-        "label": "11.Qxd4",
-        "master_games": 25
-       },
-       {
-        "ply": 21,
-        "san": "d5",
-        "label": "11...d5",
-        "master_games": 10
-       },
-       {
-        "ply": 22,
-        "san": "Nc3",
-        "label": "12.Nc3",
-        "master_games": 3
-       },
-       {
-        "ply": 23,
-        "san": "Be6",
-        "label": "12...Be6",
-        "master_games": 1
-       },
-       {
-        "ply": 24,
-        "san": "Na4",
-        "label": "13.Na4",
-        "master_games": 1
-       },
-       {
-        "ply": 25,
-        "san": "Qb8",
-        "label": "13...Qb8",
-        "master_games": 1
-       },
-       {
-        "ply": 26,
-        "san": "a3",
-        "label": "14.a3",
+        "san": "Nb6",
+        "label": "8...Nb6",
         "master_games": null
        }
       ],
       "games": [
-       "game-03"
+       "game-06"
       ],
       "novelties": [
        {
-        "game_id": "game-03",
-        "round": "3.1",
-        "side": "white",
+        "game_id": "game-06",
+        "round": "6.1",
+        "side": "black",
         "player": "Sindarov, Javokhir",
-        "result": "1/2-1/2",
-        "ply": 26
+        "result": "0-1",
+        "ply": 15
        }
       ],
       "ends": [],
@@ -5602,6 +10054,157 @@
     ],
     "ends": [],
     "children": []
+   },
+   {
+    "moves": [
+     {
+      "ply": 0,
+      "san": "Nf3",
+      "label": "1.Nf3",
+      "master_games": 303299
+     },
+     {
+      "ply": 1,
+      "san": "d5",
+      "label": "1...d5",
+      "master_games": 91917
+     },
+     {
+      "ply": 2,
+      "san": "g3",
+      "label": "2.g3",
+      "master_games": 36392
+     },
+     {
+      "ply": 3,
+      "san": "Nf6",
+      "label": "2...Nf6",
+      "master_games": 14323
+     },
+     {
+      "ply": 4,
+      "san": "Bg2",
+      "label": "3.Bg2",
+      "master_games": 25068
+     },
+     {
+      "ply": 5,
+      "san": "c5",
+      "label": "3...c5",
+      "master_games": 3220
+     },
+     {
+      "ply": 6,
+      "san": "O-O",
+      "label": "4.O-O",
+      "master_games": 3724
+     },
+     {
+      "ply": 7,
+      "san": "g6",
+      "label": "4...g6",
+      "master_games": 453
+     },
+     {
+      "ply": 8,
+      "san": "d3",
+      "label": "5.d3",
+      "master_games": 78
+     },
+     {
+      "ply": 9,
+      "san": "Bg7",
+      "label": "5...Bg7",
+      "master_games": 77
+     },
+     {
+      "ply": 10,
+      "san": "Nbd2",
+      "label": "6.Nbd2",
+      "master_games": 122
+     },
+     {
+      "ply": 11,
+      "san": "O-O",
+      "label": "6...O-O",
+      "master_games": 72
+     },
+     {
+      "ply": 12,
+      "san": "e4",
+      "label": "7.e4",
+      "master_games": 648
+     },
+     {
+      "ply": 13,
+      "san": "Nc6",
+      "label": "7...Nc6",
+      "master_games": 556
+     },
+     {
+      "ply": 14,
+      "san": "c3",
+      "label": "8.c3",
+      "master_games": 373
+     },
+     {
+      "ply": 15,
+      "san": "dxe4",
+      "label": "8...dxe4",
+      "master_games": 79
+     },
+     {
+      "ply": 16,
+      "san": "dxe4",
+      "label": "9.dxe4",
+      "master_games": 73
+     },
+     {
+      "ply": 17,
+      "san": "Qc7",
+      "label": "9...Qc7",
+      "master_games": 45
+     },
+     {
+      "ply": 18,
+      "san": "Qe2",
+      "label": "10.Qe2",
+      "master_games": 21
+     },
+     {
+      "ply": 19,
+      "san": "Rd8",
+      "label": "10...Rd8",
+      "master_games": 9
+     },
+     {
+      "ply": 20,
+      "san": "Nc4",
+      "label": "11.Nc4",
+      "master_games": 4
+     },
+     {
+      "ply": 21,
+      "san": "b5",
+      "label": "11...b5",
+      "master_games": null
+     }
+    ],
+    "games": [
+     "game-05"
+    ],
+    "novelties": [
+     {
+      "game_id": "game-05",
+      "round": "5.1",
+      "side": "black",
+      "player": "Gukesh D",
+      "result": "1-0",
+      "ply": 21
+     }
+    ],
+    "ends": [],
+    "children": []
    }
   ]
  },
@@ -5705,15 +10308,75 @@
       15.0
      ]
     }
+   },
+   {
+    "after_game": 4,
+    "label": "After Game 4",
+    "result": "1/2-1/2",
+    "score": {
+     "Gukesh D": 2.0,
+     "Sindarov, Javokhir": 2.0
+    },
+    "win": {
+     "Gukesh D": 11.6,
+     "Sindarov, Javokhir": 88.4
+    },
+    "tiebreak": 11.9,
+    "band": {
+     "Gukesh D": [
+      8.1,
+      15.0
+     ]
+    }
+   },
+   {
+    "after_game": 5,
+    "label": "After Game 5",
+    "result": "1-0",
+    "score": {
+     "Gukesh D": 2.0,
+     "Sindarov, Javokhir": 3.0
+    },
+    "win": {
+     "Gukesh D": 4.8,
+     "Sindarov, Javokhir": 95.2
+    },
+    "tiebreak": 6.2,
+    "band": {
+     "Gukesh D": [
+      2.3,
+      7.5
+     ]
+    }
+   },
+   {
+    "after_game": 6,
+    "label": "After Game 6",
+    "result": "0-1",
+    "score": {
+     "Gukesh D": 2.0,
+     "Sindarov, Javokhir": 4.0
+    },
+    "win": {
+     "Gukesh D": 0.9,
+     "Sindarov, Javokhir": 99.1
+    },
+    "tiebreak": 1.6,
+    "band": {
+     "Gukesh D": [
+      0.2,
+      2.2
+     ]
+    }
    }
   ],
   "next_game": {
-   "round": 4,
-   "white": "Gukesh D",
-   "black": "Sindarov, Javokhir",
-   "white_win": 12.2,
+   "round": 7,
+   "white": "Sindarov, Javokhir",
+   "black": "Gukesh D",
+   "white_win": 32.4,
    "draw": 65.0,
-   "black_win": 22.8
+   "black_win": 2.6
   }
  },
  "alerts": [
@@ -6307,8 +10970,1505 @@
      ]
     }
    ]
+  },
+  {
+   "game_id": "game-04",
+   "game": "Game 4",
+   "alerts": [
+    {
+     "game_id": "game-04",
+     "game": "Game 4",
+     "player": "Sindarov, Javokhir",
+     "kind": "record",
+     "metric": "prep_time",
+     "text": "Game 4: Sindarov set the least time used before leaving theory in any game so far: 1m 56s (previous low 5m 17s).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.7,
+       "time_used": 6249,
+       "longest_think": 1372,
+       "longest_think_label": "14.c4",
+       "prep_time": 317,
+       "reaction_to_novelty": 1372,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.2,
+       "time_used": 2314,
+       "longest_think": 643,
+       "longest_think_label": "12...Rc8",
+       "prep_time": 470,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8781,
+       "longest_think": 966,
+       "longest_think_label": "21.c3",
+       "prep_time": 2085,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 7,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.3,
+       "time_used": 6103,
+       "longest_think": 1078,
+       "longest_think_label": "5...Nc6",
+       "prep_time": 116,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      }
+     ],
+     "tile": {
+      "badge": "new low",
+      "value": "1m 56s",
+      "label": "prep time",
+      "was": "5m 17s"
+     }
+    },
+    {
+     "game_id": "game-04",
+     "game": "Game 4",
+     "player": "Sindarov, Javokhir",
+     "kind": "record",
+     "metric": "accuracy",
+     "text": "Game 4: Sindarov set the highest accuracy of the match so far: 99.3% (previous high 99.2%).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.7,
+       "time_used": 6249,
+       "longest_think": 1372,
+       "longest_think_label": "14.c4",
+       "prep_time": 317,
+       "reaction_to_novelty": 1372,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.2,
+       "time_used": 2314,
+       "longest_think": 643,
+       "longest_think_label": "12...Rc8",
+       "prep_time": 470,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8781,
+       "longest_think": 966,
+       "longest_think_label": "21.c3",
+       "prep_time": 2085,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 7,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.3,
+       "time_used": 6103,
+       "longest_think": 1078,
+       "longest_think_label": "5...Nc6",
+       "prep_time": 116,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      }
+     ],
+     "tile": {
+      "badge": "new high",
+      "value": "99.3%",
+      "label": "accuracy",
+      "was": "99.2%"
+     }
+    },
+    {
+     "game_id": "game-04",
+     "game": "Game 4",
+     "player": "Sindarov, Javokhir",
+     "kind": "streak",
+     "metric": "accuracy",
+     "text": "Sindarov's accuracy rose for the second game in a row (97.2% → 99.2% → 99.3%).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.7,
+       "time_used": 6249,
+       "longest_think": 1372,
+       "longest_think_label": "14.c4",
+       "prep_time": 317,
+       "reaction_to_novelty": 1372,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.2,
+       "time_used": 2314,
+       "longest_think": 643,
+       "longest_think_label": "12...Rc8",
+       "prep_time": 470,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8781,
+       "longest_think": 966,
+       "longest_think_label": "21.c3",
+       "prep_time": 2085,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 7,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.3,
+       "time_used": 6103,
+       "longest_think": 1078,
+       "longest_think_label": "5...Nc6",
+       "prep_time": 116,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      }
+     ],
+     "short": "Accuracy rose again: 97.2% → 99.2% → 99.3%"
+    },
+    {
+     "game_id": "game-04",
+     "game": "Game 4",
+     "player": "Sindarov, Javokhir",
+     "kind": "streak",
+     "metric": "longest_think",
+     "text": "Sindarov's longest think rose for the second game in a row (10m 43s → 16m 06s → 17m 58s).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.7,
+       "time_used": 6249,
+       "longest_think": 1372,
+       "longest_think_label": "14.c4",
+       "prep_time": 317,
+       "reaction_to_novelty": 1372,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.2,
+       "time_used": 2314,
+       "longest_think": 643,
+       "longest_think_label": "12...Rc8",
+       "prep_time": 470,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8781,
+       "longest_think": 966,
+       "longest_think_label": "21.c3",
+       "prep_time": 2085,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 7,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.3,
+       "time_used": 6103,
+       "longest_think": 1078,
+       "longest_think_label": "5...Nc6",
+       "prep_time": 116,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      }
+     ],
+     "short": "Longest think rose again: 10m 43s → 16m 06s → 17m 58s"
+    },
+    {
+     "game_id": "game-04",
+     "game": "Game 4",
+     "player": null,
+     "kind": "record",
+     "metric": "novelty_ply",
+     "text": "Game 4 left theory earliest so far, at 5...Nc6 (previous earliest: move 11).",
+     "evidence": [
+      [
+       "Game 1",
+       25
+      ],
+      [
+       "Game 2",
+       21
+      ],
+      [
+       "Game 3",
+       26
+      ],
+      [
+       "Game 4",
+       9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "game_id": "game-05",
+   "game": "Game 5",
+   "alerts": [
+    {
+     "game_id": "game-05",
+     "game": "Game 5",
+     "player": "Gukesh D",
+     "kind": "record",
+     "metric": "prep_time",
+     "text": "Game 5: Gukesh set the most time used before leaving theory in any game so far: 38m 30s (previous high 25m 15s).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.8,
+       "time_used": 6926,
+       "longest_think": 2174,
+       "longest_think_label": "17...Bb4",
+       "prep_time": 1515,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 3,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.5,
+       "time_used": 4667,
+       "longest_think": 1769,
+       "longest_think_label": "16.f3",
+       "prep_time": 1005,
+       "reaction_to_novelty": 837,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8594,
+       "longest_think": 951,
+       "longest_think_label": "29...gxf4",
+       "prep_time": 117,
+       "reaction_to_novelty": 7,
+       "errors": 0,
+       "time_trouble_moves": 1,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.2,
+       "time_used": 6809,
+       "longest_think": 1519,
+       "longest_think_label": "11.a4",
+       "prep_time": 150,
+       "reaction_to_novelty": 10,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 95.8,
+       "time_used": 7794,
+       "longest_think": 1965,
+       "longest_think_label": "13...Nd5",
+       "prep_time": 2310,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 6,
+       "missed_chances": 0
+      }
+     ],
+     "tile": {
+      "badge": "new high",
+      "value": "38m 30s",
+      "label": "prep time",
+      "was": "25m 15s"
+     }
+    },
+    {
+     "game_id": "game-05",
+     "game": "Game 5",
+     "player": "Gukesh D",
+     "kind": "record",
+     "metric": "accuracy",
+     "text": "Game 5: Gukesh set the lowest accuracy of the match so far: 95.8% (previous low 97.5%).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.8,
+       "time_used": 6926,
+       "longest_think": 2174,
+       "longest_think_label": "17...Bb4",
+       "prep_time": 1515,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 3,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.5,
+       "time_used": 4667,
+       "longest_think": 1769,
+       "longest_think_label": "16.f3",
+       "prep_time": 1005,
+       "reaction_to_novelty": 837,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8594,
+       "longest_think": 951,
+       "longest_think_label": "29...gxf4",
+       "prep_time": 117,
+       "reaction_to_novelty": 7,
+       "errors": 0,
+       "time_trouble_moves": 1,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.2,
+       "time_used": 6809,
+       "longest_think": 1519,
+       "longest_think_label": "11.a4",
+       "prep_time": 150,
+       "reaction_to_novelty": 10,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 95.8,
+       "time_used": 7794,
+       "longest_think": 1965,
+       "longest_think_label": "13...Nd5",
+       "prep_time": 2310,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 6,
+       "missed_chances": 0
+      }
+     ],
+     "tile": {
+      "badge": "new low",
+      "value": "95.8%",
+      "label": "accuracy",
+      "was": "97.5%"
+     }
+    },
+    {
+     "game_id": "game-05",
+     "game": "Game 5",
+     "player": "Gukesh D",
+     "kind": "streak",
+     "metric": "prep_time",
+     "text": "Gukesh's time used before leaving theory rose for the second game in a row (1m 57s → 2m 30s → 38m 30s).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.8,
+       "time_used": 6926,
+       "longest_think": 2174,
+       "longest_think_label": "17...Bb4",
+       "prep_time": 1515,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 3,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.5,
+       "time_used": 4667,
+       "longest_think": 1769,
+       "longest_think_label": "16.f3",
+       "prep_time": 1005,
+       "reaction_to_novelty": 837,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8594,
+       "longest_think": 951,
+       "longest_think_label": "29...gxf4",
+       "prep_time": 117,
+       "reaction_to_novelty": 7,
+       "errors": 0,
+       "time_trouble_moves": 1,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.2,
+       "time_used": 6809,
+       "longest_think": 1519,
+       "longest_think_label": "11.a4",
+       "prep_time": 150,
+       "reaction_to_novelty": 10,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 95.8,
+       "time_used": 7794,
+       "longest_think": 1965,
+       "longest_think_label": "13...Nd5",
+       "prep_time": 2310,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 6,
+       "missed_chances": 0
+      }
+     ],
+     "short": "Time used before leaving theory rose again: 1m 57s → 2m 30s → 38m 30s"
+    },
+    {
+     "game_id": "game-05",
+     "game": "Game 5",
+     "player": "Gukesh D",
+     "kind": "streak",
+     "metric": "longest_think",
+     "text": "Gukesh's longest think rose for the second game in a row (15m 51s → 25m 19s → 32m 45s).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.8,
+       "time_used": 6926,
+       "longest_think": 2174,
+       "longest_think_label": "17...Bb4",
+       "prep_time": 1515,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 3,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.5,
+       "time_used": 4667,
+       "longest_think": 1769,
+       "longest_think_label": "16.f3",
+       "prep_time": 1005,
+       "reaction_to_novelty": 837,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8594,
+       "longest_think": 951,
+       "longest_think_label": "29...gxf4",
+       "prep_time": 117,
+       "reaction_to_novelty": 7,
+       "errors": 0,
+       "time_trouble_moves": 1,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.2,
+       "time_used": 6809,
+       "longest_think": 1519,
+       "longest_think_label": "11.a4",
+       "prep_time": 150,
+       "reaction_to_novelty": 10,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 95.8,
+       "time_used": 7794,
+       "longest_think": 1965,
+       "longest_think_label": "13...Nd5",
+       "prep_time": 2310,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 6,
+       "missed_chances": 0
+      }
+     ],
+     "short": "Longest think rose again: 15m 51s → 25m 19s → 32m 45s"
+    },
+    {
+     "game_id": "game-05",
+     "game": "Game 5",
+     "player": "Gukesh D",
+     "kind": "first",
+     "metric": "errors",
+     "text": "Game 5: Gukesh's first mistake of the match (engine-classified).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.8,
+       "time_used": 6926,
+       "longest_think": 2174,
+       "longest_think_label": "17...Bb4",
+       "prep_time": 1515,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 3,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.5,
+       "time_used": 4667,
+       "longest_think": 1769,
+       "longest_think_label": "16.f3",
+       "prep_time": 1005,
+       "reaction_to_novelty": 837,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8594,
+       "longest_think": 951,
+       "longest_think_label": "29...gxf4",
+       "prep_time": 117,
+       "reaction_to_novelty": 7,
+       "errors": 0,
+       "time_trouble_moves": 1,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.2,
+       "time_used": 6809,
+       "longest_think": 1519,
+       "longest_think_label": "11.a4",
+       "prep_time": 150,
+       "reaction_to_novelty": 10,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 95.8,
+       "time_used": 7794,
+       "longest_think": 1965,
+       "longest_think_label": "13...Nd5",
+       "prep_time": 2310,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 6,
+       "missed_chances": 0
+      }
+     ]
+    },
+    {
+     "game_id": "game-05",
+     "game": "Game 5",
+     "player": "Sindarov, Javokhir",
+     "kind": "record",
+     "metric": "longest_think",
+     "text": "Game 5: Sindarov set the longest single think of the match so far (11.Nc4): 25m 35s (previous high 22m 52s).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.7,
+       "time_used": 6249,
+       "longest_think": 1372,
+       "longest_think_label": "14.c4",
+       "prep_time": 317,
+       "reaction_to_novelty": 1372,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.2,
+       "time_used": 2314,
+       "longest_think": 643,
+       "longest_think_label": "12...Rc8",
+       "prep_time": 470,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8781,
+       "longest_think": 966,
+       "longest_think_label": "21.c3",
+       "prep_time": 2085,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 7,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.3,
+       "time_used": 6103,
+       "longest_think": 1078,
+       "longest_think_label": "5...Nc6",
+       "prep_time": 116,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 98.5,
+       "time_used": 7394,
+       "longest_think": 1535,
+       "longest_think_label": "11.Nc4",
+       "prep_time": 1787,
+       "reaction_to_novelty": 262,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      }
+     ],
+     "tile": {
+      "badge": "new high",
+      "value": "25m 35s",
+      "label": "longest think",
+      "was": "22m 52s"
+     }
+    },
+    {
+     "game_id": "game-05",
+     "game": "Game 5",
+     "player": "Sindarov, Javokhir",
+     "kind": "streak",
+     "metric": "longest_think",
+     "text": "Sindarov's longest think rose for the third game in a row (10m 43s → 16m 06s → 17m 58s → 25m 35s).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.7,
+       "time_used": 6249,
+       "longest_think": 1372,
+       "longest_think_label": "14.c4",
+       "prep_time": 317,
+       "reaction_to_novelty": 1372,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.2,
+       "time_used": 2314,
+       "longest_think": 643,
+       "longest_think_label": "12...Rc8",
+       "prep_time": 470,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8781,
+       "longest_think": 966,
+       "longest_think_label": "21.c3",
+       "prep_time": 2085,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 7,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.3,
+       "time_used": 6103,
+       "longest_think": 1078,
+       "longest_think_label": "5...Nc6",
+       "prep_time": 116,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 98.5,
+       "time_used": 7394,
+       "longest_think": 1535,
+       "longest_think_label": "11.Nc4",
+       "prep_time": 1787,
+       "reaction_to_novelty": 262,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      }
+     ],
+     "short": "Longest think rose again: 10m 43s → 16m 06s → 17m 58s → 25m 35s"
+    },
+    {
+     "game_id": "game-05",
+     "game": "Game 5",
+     "player": "Sindarov, Javokhir",
+     "kind": "first",
+     "metric": "result",
+     "text": "Game 5: the first decisive game of the match after 4 draws: Sindarov won.",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "game_id": "game-06",
+   "game": "Game 6",
+   "alerts": [
+    {
+     "game_id": "game-06",
+     "game": "Game 6",
+     "player": "Gukesh D",
+     "kind": "record",
+     "metric": "accuracy",
+     "text": "Game 6: Gukesh set the lowest accuracy of the match so far: 88.9% (previous low 95.8%).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.8,
+       "time_used": 6926,
+       "longest_think": 2174,
+       "longest_think_label": "17...Bb4",
+       "prep_time": 1515,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 3,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.5,
+       "time_used": 4667,
+       "longest_think": 1769,
+       "longest_think_label": "16.f3",
+       "prep_time": 1005,
+       "reaction_to_novelty": 837,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8594,
+       "longest_think": 951,
+       "longest_think_label": "29...gxf4",
+       "prep_time": 117,
+       "reaction_to_novelty": 7,
+       "errors": 0,
+       "time_trouble_moves": 1,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.2,
+       "time_used": 6809,
+       "longest_think": 1519,
+       "longest_think_label": "11.a4",
+       "prep_time": 150,
+       "reaction_to_novelty": 10,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 95.8,
+       "time_used": 7794,
+       "longest_think": 1965,
+       "longest_think_label": "13...Nd5",
+       "prep_time": 2310,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 6,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-06",
+       "game": "Game 6",
+       "accuracy": 88.9,
+       "time_used": 6804,
+       "longest_think": 1471,
+       "longest_think_label": "11.exf6",
+       "prep_time": 190,
+       "reaction_to_novelty": 43,
+       "errors": 2,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      }
+     ],
+     "tile": {
+      "badge": "new low",
+      "value": "88.9%",
+      "label": "accuracy",
+      "was": "95.8%"
+     }
+    },
+    {
+     "game_id": "game-06",
+     "game": "Game 6",
+     "player": "Gukesh D",
+     "kind": "streak",
+     "metric": "accuracy",
+     "text": "Gukesh's accuracy fell for the second game in a row (99.2% → 95.8% → 88.9%).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.8,
+       "time_used": 6926,
+       "longest_think": 2174,
+       "longest_think_label": "17...Bb4",
+       "prep_time": 1515,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 3,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.5,
+       "time_used": 4667,
+       "longest_think": 1769,
+       "longest_think_label": "16.f3",
+       "prep_time": 1005,
+       "reaction_to_novelty": 837,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8594,
+       "longest_think": 951,
+       "longest_think_label": "29...gxf4",
+       "prep_time": 117,
+       "reaction_to_novelty": 7,
+       "errors": 0,
+       "time_trouble_moves": 1,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.2,
+       "time_used": 6809,
+       "longest_think": 1519,
+       "longest_think_label": "11.a4",
+       "prep_time": 150,
+       "reaction_to_novelty": 10,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 95.8,
+       "time_used": 7794,
+       "longest_think": 1965,
+       "longest_think_label": "13...Nd5",
+       "prep_time": 2310,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 6,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-06",
+       "game": "Game 6",
+       "accuracy": 88.9,
+       "time_used": 6804,
+       "longest_think": 1471,
+       "longest_think_label": "11.exf6",
+       "prep_time": 190,
+       "reaction_to_novelty": 43,
+       "errors": 2,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      }
+     ],
+     "short": "Accuracy fell again: 99.2% → 95.8% → 88.9%"
+    },
+    {
+     "game_id": "game-06",
+     "game": "Game 6",
+     "player": "Sindarov, Javokhir",
+     "kind": "record",
+     "metric": "prep_time",
+     "text": "Game 6: Sindarov set the least time used before leaving theory in any game so far: 1m 15s (previous low 1m 56s).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.7,
+       "time_used": 6249,
+       "longest_think": 1372,
+       "longest_think_label": "14.c4",
+       "prep_time": 317,
+       "reaction_to_novelty": 1372,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.2,
+       "time_used": 2314,
+       "longest_think": 643,
+       "longest_think_label": "12...Rc8",
+       "prep_time": 470,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8781,
+       "longest_think": 966,
+       "longest_think_label": "21.c3",
+       "prep_time": 2085,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 7,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.3,
+       "time_used": 6103,
+       "longest_think": 1078,
+       "longest_think_label": "5...Nc6",
+       "prep_time": 116,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 98.5,
+       "time_used": 7394,
+       "longest_think": 1535,
+       "longest_think_label": "11.Nc4",
+       "prep_time": 1787,
+       "reaction_to_novelty": 262,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-06",
+       "game": "Game 6",
+       "accuracy": 96.6,
+       "time_used": 5762,
+       "longest_think": 1338,
+       "longest_think_label": "16...Bd5",
+       "prep_time": 75,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 0,
+       "missed_chances": 1
+      }
+     ],
+     "tile": {
+      "badge": "new low",
+      "value": "1m 15s",
+      "label": "prep time",
+      "was": "1m 56s"
+     }
+    },
+    {
+     "game_id": "game-06",
+     "game": "Game 6",
+     "player": "Sindarov, Javokhir",
+     "kind": "record",
+     "metric": "accuracy",
+     "text": "Game 6: Sindarov set the lowest accuracy of the match so far: 96.6% (previous low 97.2%).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.7,
+       "time_used": 6249,
+       "longest_think": 1372,
+       "longest_think_label": "14.c4",
+       "prep_time": 317,
+       "reaction_to_novelty": 1372,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.2,
+       "time_used": 2314,
+       "longest_think": 643,
+       "longest_think_label": "12...Rc8",
+       "prep_time": 470,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8781,
+       "longest_think": 966,
+       "longest_think_label": "21.c3",
+       "prep_time": 2085,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 7,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.3,
+       "time_used": 6103,
+       "longest_think": 1078,
+       "longest_think_label": "5...Nc6",
+       "prep_time": 116,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 98.5,
+       "time_used": 7394,
+       "longest_think": 1535,
+       "longest_think_label": "11.Nc4",
+       "prep_time": 1787,
+       "reaction_to_novelty": 262,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-06",
+       "game": "Game 6",
+       "accuracy": 96.6,
+       "time_used": 5762,
+       "longest_think": 1338,
+       "longest_think_label": "16...Bd5",
+       "prep_time": 75,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 0,
+       "missed_chances": 1
+      }
+     ],
+     "tile": {
+      "badge": "new low",
+      "value": "96.6%",
+      "label": "accuracy",
+      "was": "97.2%"
+     }
+    },
+    {
+     "game_id": "game-06",
+     "game": "Game 6",
+     "player": "Sindarov, Javokhir",
+     "kind": "streak",
+     "metric": "accuracy",
+     "text": "Sindarov's accuracy fell for the second game in a row (99.3% → 98.5% → 96.6%).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.7,
+       "time_used": 6249,
+       "longest_think": 1372,
+       "longest_think_label": "14.c4",
+       "prep_time": 317,
+       "reaction_to_novelty": 1372,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.2,
+       "time_used": 2314,
+       "longest_think": 643,
+       "longest_think_label": "12...Rc8",
+       "prep_time": 470,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8781,
+       "longest_think": 966,
+       "longest_think_label": "21.c3",
+       "prep_time": 2085,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 7,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.3,
+       "time_used": 6103,
+       "longest_think": 1078,
+       "longest_think_label": "5...Nc6",
+       "prep_time": 116,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 98.5,
+       "time_used": 7394,
+       "longest_think": 1535,
+       "longest_think_label": "11.Nc4",
+       "prep_time": 1787,
+       "reaction_to_novelty": 262,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-06",
+       "game": "Game 6",
+       "accuracy": 96.6,
+       "time_used": 5762,
+       "longest_think": 1338,
+       "longest_think_label": "16...Bd5",
+       "prep_time": 75,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 0,
+       "missed_chances": 1
+      }
+     ],
+     "short": "Accuracy fell again: 99.3% → 98.5% → 96.6%"
+    },
+    {
+     "game_id": "game-06",
+     "game": "Game 6",
+     "player": "Sindarov, Javokhir",
+     "kind": "first",
+     "metric": "errors",
+     "text": "Game 6: Sindarov's first mistake of the match (engine-classified).",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.7,
+       "time_used": 6249,
+       "longest_think": 1372,
+       "longest_think_label": "14.c4",
+       "prep_time": 317,
+       "reaction_to_novelty": 1372,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.2,
+       "time_used": 2314,
+       "longest_think": 643,
+       "longest_think_label": "12...Rc8",
+       "prep_time": 470,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8781,
+       "longest_think": 966,
+       "longest_think_label": "21.c3",
+       "prep_time": 2085,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 7,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.3,
+       "time_used": 6103,
+       "longest_think": 1078,
+       "longest_think_label": "5...Nc6",
+       "prep_time": 116,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 98.5,
+       "time_used": 7394,
+       "longest_think": 1535,
+       "longest_think_label": "11.Nc4",
+       "prep_time": 1787,
+       "reaction_to_novelty": 262,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-06",
+       "game": "Game 6",
+       "accuracy": 96.6,
+       "time_used": 5762,
+       "longest_think": 1338,
+       "longest_think_label": "16...Bd5",
+       "prep_time": 75,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 0,
+       "missed_chances": 1
+      }
+     ]
+    },
+    {
+     "game_id": "game-06",
+     "game": "Game 6",
+     "player": "Sindarov, Javokhir",
+     "kind": "first",
+     "metric": "missed_chances",
+     "text": "Game 6: the first time Sindarov let an opponent error go unpunished.",
+     "evidence": [
+      {
+       "game_id": "game-01",
+       "game": "Game 1",
+       "accuracy": 98.7,
+       "time_used": 6249,
+       "longest_think": 1372,
+       "longest_think_label": "14.c4",
+       "prep_time": 317,
+       "reaction_to_novelty": 1372,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-02",
+       "game": "Game 2",
+       "accuracy": 97.2,
+       "time_used": 2314,
+       "longest_think": 643,
+       "longest_think_label": "12...Rc8",
+       "prep_time": 470,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-03",
+       "game": "Game 3",
+       "accuracy": 99.2,
+       "time_used": 8781,
+       "longest_think": 966,
+       "longest_think_label": "21.c3",
+       "prep_time": 2085,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 7,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-04",
+       "game": "Game 4",
+       "accuracy": 99.3,
+       "time_used": 6103,
+       "longest_think": 1078,
+       "longest_think_label": "5...Nc6",
+       "prep_time": 116,
+       "reaction_to_novelty": null,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-05",
+       "game": "Game 5",
+       "accuracy": 98.5,
+       "time_used": 7394,
+       "longest_think": 1535,
+       "longest_think_label": "11.Nc4",
+       "prep_time": 1787,
+       "reaction_to_novelty": 262,
+       "errors": 0,
+       "time_trouble_moves": 0,
+       "missed_chances": 0
+      },
+      {
+       "game_id": "game-06",
+       "game": "Game 6",
+       "accuracy": 96.6,
+       "time_used": 5762,
+       "longest_think": 1338,
+       "longest_think_label": "16...Bd5",
+       "prep_time": 75,
+       "reaction_to_novelty": null,
+       "errors": 1,
+       "time_trouble_moves": 0,
+       "missed_chances": 1
+      }
+     ]
+    }
+   ]
   }
  ],
  "alerts_min_games": 3,
- "generated_at": "2026-11-28T02:17:19+00:00"
+ "generated_at": "2026-12-01T21:27:15+00:00"
 }
