@@ -15,7 +15,32 @@ from .gist import claude_write, gist_facts
 from .narrative import _claude_available, fmt_dur, short
 
 log = logging.getLogger(__name__)
-PROMPT_VERSION = "story-v1"
+PROMPT_VERSION = "story-v2"
+
+_BLACK_WORDS = ("Defense", "Defence", "Counter")
+_WHITE_WORDS = ("Attack", "System", "Opening")
+
+
+def opening_parts(name: str | None, white: str, black: str) -> list[dict]:
+    """Split an opening name into parts and say whose choice each part is, where the name makes it clear.
+
+    "Sicilian Defense: Hyperaccelerated Dragon" -> Sicilian Defense is Black's; the Dragon (a Sicilian line) too.
+    A "Defense" is Black's choice; an "Attack", "System" or "Opening" is White's set-up; anything else is left open.
+    """
+    if not name:
+        return []
+    parts = [p.strip() for chunk in name.split(":") for p in chunk.split(",") if p.strip()]
+    out, inherited = [], None
+    for i, part in enumerate(parts):
+        side = "black" if any(w in part for w in _BLACK_WORDS) else "white" if any(w in part for w in _WHITE_WORDS) else None
+        if side is None and i > 0 and inherited == "black":
+            side = "black"          # a named line inside Black's defence (Dragon, Najdorf, ...) is Black's too
+        if i == 0:
+            inherited = side
+        who = {"black": f"{black} (Black)", "white": f"{white} (White)"}.get(side, "not clear from the name")
+        out.append({"name": part, "chosen_by": who})
+    return out
+
 
 
 def _crowd(doc: dict, display: dict) -> dict | None:
@@ -42,6 +67,7 @@ def story_facts(docs: list[dict], odds: dict | None, alerts: list[dict], pattern
             "game": int(str(d["round"]).split(".")[0]), "date": (d.get("date") or "").replace(".", "-"),
             "white": f["white"], "black": f["black"], "result": f["result"], "moves": f["moves"],
             "opening": f"{f['opening'].get('name')} ({f['opening'].get('eco')})",
+            "opening_parts": opening_parts(f["opening"].get("name"), f["white"], f["black"]),
             "left_theory": f"{f['opening'].get('left_theory_with')} by {f['opening'].get('left_theory_by')}" if f["opening"].get("left_theory_with") else None,
             "time_used_before_leaving_theory": f["opening"].get("time_used_before_leaving_theory"),
             "players": {k: {x: v[x] for x in ("accuracy_pct", "inaccuracies", "mistakes", "blunders", "time_used", "longest_think", "lowest_clock_before_move_40_bonus")}
@@ -99,6 +125,9 @@ and (labelled crowd_opinion) counts of public comments. Rules:
 - Never mention a chess move that does not appear in the facts; write moves exactly as given (e.g. 21.c3).
 - Refer to the players by name, never with pronouns, and write sentences that read naturally without them.
 - Engine edges under about 0.3 pawns are roughly level; do not inflate them.
+- Openings: a player only "chose", "steered into" or "played" an opening if opening_parts says that part was chosen by
+  that player. Otherwise describe it neutrally ("Game 6 was a Hyperaccelerated Dragon, with Gukesh as White").
+  Remember a Defense is chosen by the player with Black, even in a game where the other player had White.
 - The rating model is not a judgement of how well anyone played; say it comes from ratings. Crowd numbers are opinion
   from commenters, not evidence; if you mention them, say so and keep it to one sentence.
 - Use hedged language for anything about intentions or feelings. Do not predict results.

@@ -53,3 +53,12 @@ def test_match_story_template_and_facts(doc, monkeypatch):
     assert out["source"] == "template" and out["facts"]["games"][0]["game"] == 3
     text = " ".join(s["text"] for s in out["sections"])
     assert gist.ungrounded(text, out["facts"]) == [] and not gist._PRONOUN.search(text)
+
+
+def test_opening_parts_credit_the_right_player():
+    from storyteller.story import opening_parts
+    who = lambda name: {p["name"]: p["chosen_by"] for p in opening_parts(name, "Gukesh", "Sindarov")}
+    assert who("Sicilian Defense: Hyperaccelerated Dragon") == {"Sicilian Defense": "Sindarov (Black)", "Hyperaccelerated Dragon": "Sindarov (Black)"}
+    assert who("Petrov's Defense: Modern Attack") == {"Petrov's Defense": "Sindarov (Black)", "Modern Attack": "Gukesh (White)"}
+    assert who("Queen's Pawn Game: London System")["London System"] == "Gukesh (White)"
+    assert who("Ruy Lopez: Berlin Defense")["Ruy Lopez"] == "not clear from the name"

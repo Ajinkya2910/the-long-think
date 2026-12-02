@@ -1,45 +1,45 @@
 {
  "story": {
-  "headline": "Sindarov wins twice after four draws, leads 4-2",
-  "summary": "After six of 14 scheduled games, Sindarov leads Gukesh 4-2. The first four games were tightly contested draws in which both players stayed highly accurate, before Sindarov won Game 5 with White and Game 6 with Black. Game 7 is on 2026-12-02.",
+  "headline": "Sindarov leads 4-2 after two straight wins",
+  "summary": "Sindarov leads Gukesh 4-2 after six of the 14 scheduled games. The match opened with four draws played at very high engine accuracy, then Sindarov won Game 5 and Game 6 back to back.",
   "sections": [
    {
-    "title": "Openings: varied, with Sindarov quicker out of the book",
-    "text": "Sindarov has steered the White games into a Berlin Defense twice and then a King's Indian Attack, while Gukesh's White games brought a London System, a Petrov's Defense and a Hyperaccelerated Dragon. Sindarov is credited with four novelties to Gukesh's two, including 5...Nc6 in Game 4, which left theory earlier than any other game so far. Preparation time has swung for Gukesh: just 1m 57s before leaving theory in Game 3, but 38m 30s in Game 5 before 11...b5. In Game 6, Sindarov needed only 1m 15s before leaving theory with 8...Nb6, the quickest of the match."
+    "title": "Openings and preparation",
+    "text": "Gukesh chose the Berlin Defense as Black in Game 1 and Game 3, and the London System as White in Game 2. Sindarov answered with the Petrov's Defense in Game 4, where Gukesh chose the Modern Attack. Sindarov then chose the King's Indian Attack as White in Game 5 and the Sicilian Hyperaccelerated Dragon as Black in Game 6. The engine counts four novelties for Sindarov and two for Gukesh, including Gukesh's 13...Bd7 in Game 1 and Sindarov's 5...Nc6 in Game 4. In Game 6, Sindarov left theory after only 1m 15s on the clock, the quickest exit of the match so far."
    },
    {
-    "title": "Clock pressure has hit Gukesh harder",
-    "text": "Gukesh first dropped under five minutes before move 40 in Game 1, at 4m 40s after 36...Kg8. Sindarov's tightest moment came in Game 3, with just 8s left after 39.Bb4, yet the game was still held to a draw. In Game 5, Gukesh spent 32m 45s on 13...Nd5 and was down to 31s after 39...gxf5. Both players have used most of their time in the middlegame: 67.6% for Gukesh and 70.6% for Sindarov."
+    "title": "The clock",
+    "text": "Gukesh has dipped under five minutes before move 40 three times: 4m 40s in Game 1, 4m 48s in Game 3 and just 31s after 39...gxf5 in Game 5. Sindarov's tightest moment came in Game 3, with 8s left after 39.Bb4. In Game 5, Gukesh used 38m 30s before leaving theory, the most of the match, and then spent 32m 45s on 13...Nd5. Sindarov's longest think of the match was 25m 35s on 11.Nc4 in that same game."
    },
    {
-    "title": "Near-perfect draws, then the errors arrived",
-    "text": "In the first four games neither player made a single inaccuracy, mistake or blunder, and accuracy peaked at 99.3% for Sindarov in Game 4. The balance broke in Game 5, when the engine flagged 31...Qd2 by Gukesh as turning a level endgame sour. In Game 6, Gukesh's accuracy fell to 88.9% with two blunders, the quick 21.Qe2 and then 23.Qg4 after a 10-minute think. In positions the engine rates as hard, Sindarov is at 98.4% over 26 moves, compared with 89.1% over 12 moves for Gukesh."
+    "title": "Accuracy and errors",
+    "text": "The first four games were nearly flawless, with both players at 99.2% in Game 3 and no engine-flagged errors from either side. Gukesh's first engine-classified error came in Game 5, when 31...Qd2 turned a level endgame sour. In Game 6, the engine flagged two Gukesh blunders, 21.Qe2 and 23.Qg4, and Gukesh's accuracy fell to 88.9%. Over the match, Sindarov scores 98.6% overall and 98.4% in hard positions, against 97.2% and 89.1% for Gukesh."
    },
    {
-    "title": "What the rating model says next",
-    "text": "The rating model is based on FIDE ratings, a White bonus and a fixed draw rate, so it says nothing about how well anyone played. It already made Sindarov a 92.1% favourite before Game 1, and after Game 6 it gives Sindarov 99.1% to win the match. For Game 7, with Sindarov playing White, the model puts a draw at 65.0%, a Sindarov win at 32.4% and a Gukesh win at 2.6%. Eight games remain in the scheduled 14."
+    "title": "The rating model and Game 7",
+    "text": "The rating model works from FIDE ratings, a White bonus and a fixed draw rate, and it is not a verdict on the play. It made Sindarov a 92.1% favourite before Game 1, and after Game 6 it puts Sindarov at 99.1% to win the match, with Gukesh at 0.9%. Game 7 is on 2026-12-02, with Sindarov as White. For that game the model gives 65.0% for a draw, 32.4% for a White win and 2.6% for a Black win."
    }
   ],
   "takeaways": [
    {
-    "point": "Four flawless draws gave way to two straight wins for Sindarov, both coming after errors by Gukesh.",
+    "point": "Four tense, high-accuracy draws gave way to two Sindarov wins in a row.",
     "based_on": [
      "games",
-     "records_and_firsts",
-     "score"
+     "score",
+     "records_and_firsts"
     ]
    },
    {
-    "point": "Sindarov has been the more accurate player in hard positions, at 98.4% compared with 89.1% for Gukesh.",
+    "point": "Gukesh has run very short of time before move 40 in three of six games, including 31s left in the Game 5 loss.",
+    "based_on": [
+     "games",
+     "records_and_firsts"
+    ]
+   },
+   {
+    "point": "Sindarov has stayed much more accurate in hard positions, 98.4% against 89.1% for Gukesh.",
     "based_on": [
      "totals"
-    ]
-   },
-   {
-    "point": "Based on ratings alone, the model now gives Sindarov a 99.1% chance to win the match, and a draw is its most likely result for Game 7.",
-    "based_on": [
-     "rating_model",
-     "next_game"
     ]
    }
   ],
@@ -69,6 +69,24 @@
      "result": "draw",
      "moves": 38,
      "opening": "Ruy Lopez: Berlin Defense, l'Hermet Variation, Berlin Wall Defense (C67)",
+     "opening_parts": [
+      {
+       "name": "Ruy Lopez",
+       "chosen_by": "not clear from the name"
+      },
+      {
+       "name": "Berlin Defense",
+       "chosen_by": "Gukesh (Black)"
+      },
+      {
+       "name": "l'Hermet Variation",
+       "chosen_by": "not clear from the name"
+      },
+      {
+       "name": "Berlin Wall Defense",
+       "chosen_by": "Gukesh (Black)"
+      }
+     ],
      "left_theory": "13...Bd7 by Gukesh",
      "time_used_before_leaving_theory": {
       "Gukesh": "25m 15s",
@@ -128,6 +146,16 @@
      "result": "draw",
      "moves": 20,
      "opening": "Queen's Pawn Game: London System (D02)",
+     "opening_parts": [
+      {
+       "name": "Queen's Pawn Game",
+       "chosen_by": "not clear from the name"
+      },
+      {
+       "name": "London System",
+       "chosen_by": "Gukesh (White)"
+      }
+     ],
      "left_theory": "11...Qd8 by Sindarov",
      "time_used_before_leaving_theory": {
       "Sindarov": "7m 50s",
@@ -181,6 +209,20 @@
      "result": "draw",
      "moves": 60,
      "opening": "Ruy Lopez: Berlin Defense, Cordel Variation (C67)",
+     "opening_parts": [
+      {
+       "name": "Ruy Lopez",
+       "chosen_by": "not clear from the name"
+      },
+      {
+       "name": "Berlin Defense",
+       "chosen_by": "Gukesh (Black)"
+      },
+      {
+       "name": "Cordel Variation",
+       "chosen_by": "not clear from the name"
+      }
+     ],
      "left_theory": "14.a3 by Sindarov",
      "time_used_before_leaving_theory": {
       "Sindarov": "34m 45s",
@@ -227,6 +269,16 @@
      "result": "draw",
      "moves": 34,
      "opening": "Petrov's Defense: Modern Attack (C43)",
+     "opening_parts": [
+      {
+       "name": "Petrov's Defense",
+       "chosen_by": "Sindarov (Black)"
+      },
+      {
+       "name": "Modern Attack",
+       "chosen_by": "Gukesh (White)"
+      }
+     ],
      "left_theory": "5...Nc6 by Sindarov",
      "time_used_before_leaving_theory": {
       "Sindarov": "1m 56s",
@@ -280,6 +332,12 @@
      "result": "Sindarov won",
      "moves": 47,
      "opening": "King's Indian Attack (A05)",
+     "opening_parts": [
+      {
+       "name": "King's Indian Attack",
+       "chosen_by": "Sindarov (White)"
+      }
+     ],
      "left_theory": "11...b5 by Gukesh",
      "time_used_before_leaving_theory": {
       "Gukesh": "38m 30s",
@@ -339,6 +397,16 @@
      "result": "Sindarov won",
      "moves": 25,
      "opening": "Sicilian Defense: Hyperaccelerated Dragon (B27)",
+     "opening_parts": [
+      {
+       "name": "Sicilian Defense",
+       "chosen_by": "Sindarov (Black)"
+      },
+      {
+       "name": "Hyperaccelerated Dragon",
+       "chosen_by": "Sindarov (Black)"
+      }
+     ],
      "left_theory": "8...Nb6 by Sindarov",
      "time_used_before_leaving_theory": {
       "Sindarov": "1m 15s",
@@ -1575,16 +1643,16 @@
        "sindarov": "Sindarov, Javokhir"
       },
       "counts": {
-       "gukesh": 2,
-       "sindarov": 92,
-       "none": 171
+       "gukesh": 3,
+       "sindarov": 79,
+       "none": 187
       }
      },
-     "comments": 265,
+     "comments": 269,
      "game_feel": {
-      "exciting": 48,
+      "exciting": 55,
       "boring": 1,
-      "none": 216
+      "none": 213
      }
     }
    },
@@ -12470,5 +12538,5 @@
   }
  ],
  "alerts_min_games": 3,
- "generated_at": "2026-12-01T21:27:15+00:00"
+ "generated_at": "2026-12-02T02:46:38+00:00"
 }
